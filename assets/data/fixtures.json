@@ -1,9 +1,23 @@
 {
   "_comment": "Prochaine et derniere rencontre de chaque equipe, produites par scripts/fetch_standings.py depuis l'API FFBB. NE PAS EDITER A LA MAIN : le fichier est reecrit a chaque execution du workflow .github/workflows/classements.yml.",
-  "updatedAt": "2026-11-29T02:42:06+00:00",
+  "updatedAt": "2026-11-29T22:18:59+00:00",
   "teams": {
     "sf1": {
       "next": {
+        "date": "2026-12-06T15:30:00",
+        "journee": "11",
+        "home": "ABB CORNEBARRIEU",
+        "away": "ALBI BASKET 81",
+        "isHome": true,
+        "opponent": "ALBI BASKET 81",
+        "venue": "ESPACE SPORTIF P. de COUBERTIN",
+        "address": "Chemin des Ambrits",
+        "played": false,
+        "postponed": false,
+        "scoreHome": null,
+        "scoreAway": null
+      },
+      "last": {
         "date": "2026-11-29T15:30:00",
         "journee": "10",
         "home": "ABB CORNEBARRIEU",
@@ -12,36 +26,22 @@
         "opponent": "HAGETMAU MOMUY CASTAIGNOS BASKET",
         "venue": "ESPACE SPORTIF P. de COUBERTIN",
         "address": "Chemin des Ambrits",
-        "played": false,
-        "postponed": false,
-        "scoreHome": null,
-        "scoreAway": null
-      },
-      "last": {
-        "date": "2026-11-14T18:15:00",
-        "journee": "9",
-        "home": "AYTRE BASKET BALL",
-        "away": "ABB CORNEBARRIEU",
-        "isHome": false,
-        "opponent": "AYTRE BASKET BALL",
-        "venue": "COMPLEXE SPORTIF DES GALERES",
-        "address": "Rue des Paquerettes",
         "played": true,
         "postponed": false,
-        "scoreHome": 58,
-        "scoreAway": 50
+        "scoreHome": 53,
+        "scoreAway": 78
       },
       "count": 22,
-      "updatedAt": "2026-11-29T02:42:06+00:00"
+      "updatedAt": "2026-11-29T22:18:59+00:00"
     },
     "sf2": {
       "next": {
-        "date": "2026-11-29T13:00:00",
-        "journee": "6",
+        "date": "2026-12-06T13:00:00",
+        "journee": "7",
         "home": "ABB CORNEBARRIEU 2",
-        "away": "IE - CTC DU GRAND ARMAGNAC - UA VICOISE BASKETBALL",
+        "away": "U.S. COLOMIERS BASKET 2",
         "isHome": true,
-        "opponent": "IE - CTC DU GRAND ARMAGNAC - UA VICOISE BASKETBALL",
+        "opponent": "U.S. COLOMIERS BASKET 2",
         "venue": "ESPACE SPORTIF P. de COUBERTIN",
         "address": "Chemin des Ambrits",
         "played": false,
@@ -50,24 +50,38 @@
         "scoreAway": null
       },
       "last": {
-        "date": "2026-11-15T15:30:00",
-        "journee": "5",
-        "home": "IE - J.A. CONDOMOISE",
-        "away": "ABB CORNEBARRIEU 2",
-        "isHome": false,
-        "opponent": "IE - J.A. CONDOMOISE",
-        "venue": "SALLE OMNISPORTS",
-        "address": "Boulevard Monplaisir",
+        "date": "2026-11-29T13:00:00",
+        "journee": "6",
+        "home": "ABB CORNEBARRIEU 2",
+        "away": "IE - CTC DU GRAND ARMAGNAC - UA VICOISE BASKETBALL",
+        "isHome": true,
+        "opponent": "IE - CTC DU GRAND ARMAGNAC - UA VICOISE BASKETBALL",
+        "venue": "ESPACE SPORTIF P. de COUBERTIN",
+        "address": "Chemin des Ambrits",
         "played": true,
         "postponed": false,
-        "scoreHome": 41,
-        "scoreAway": 82
+        "scoreHome": 70,
+        "scoreAway": 66
       },
       "count": 18,
-      "updatedAt": "2026-11-29T02:42:06+00:00"
+      "updatedAt": "2026-11-29T22:18:59+00:00"
     },
     "sf3": {
       "next": {
+        "date": "2026-12-06T15:30:00",
+        "journee": "10",
+        "home": "BASKET CLUB QUINT FONSEGRIVES",
+        "away": "ABB CORNEBARRIEU 3",
+        "isHome": false,
+        "opponent": "BASKET CLUB QUINT FONSEGRIVES",
+        "venue": "SALLE POLYVALENTE DU COLLEGE",
+        "address": "ROUTE DE LA SAUNE",
+        "played": false,
+        "postponed": false,
+        "scoreHome": null,
+        "scoreAway": null
+      },
+      "last": {
         "date": "2026-11-29T15:30:00",
         "journee": "9",
         "home": "ASTRO BASKET CLUB",
@@ -76,27 +90,13 @@
         "opponent": "ASTRO BASKET CLUB",
         "venue": "GYMNASE LYCEE TOULOUSE LAUTREC",
         "address": "26 Impasse BARTHE",
-        "played": false,
-        "postponed": false,
-        "scoreHome": null,
-        "scoreAway": null
-      },
-      "last": {
-        "date": "2026-11-22T15:30:00",
-        "journee": "8",
-        "home": "ABB CORNEBARRIEU 3",
-        "away": "B. LABEGE AUZEVILLE CLUB",
-        "isHome": true,
-        "opponent": "B. LABEGE AUZEVILLE CLUB",
-        "venue": "GYMNASE SAINT-EXUPERY",
-        "address": "Rue Georges SAND",
         "played": true,
         "postponed": false,
-        "scoreHome": 43,
-        "scoreAway": 78
+        "scoreHome": 106,
+        "scoreAway": 33
       },
       "count": 22,
-      "updatedAt": "2026-11-29T02:42:06+00:00"
+      "updatedAt": "2026-11-29T22:18:59+00:00"
     },
     "sg1": {
       "next": {
@@ -128,10 +128,24 @@
         "scoreAway": 74
       },
       "count": 22,
-      "updatedAt": "2026-11-29T02:42:06+00:00"
+      "updatedAt": "2026-11-29T22:18:59+00:00"
     },
     "sg2": {
       "next": {
+        "date": "2026-12-06T13:00:00",
+        "journee": "10",
+        "home": "ASTRO BASKET CLUB 2",
+        "away": "ABB CORNEBARRIEU 2",
+        "isHome": false,
+        "opponent": "ASTRO BASKET CLUB 2",
+        "venue": "GYMNASE LYCEE TOULOUSE LAUTREC",
+        "address": "26 Impasse BARTHE",
+        "played": false,
+        "postponed": false,
+        "scoreHome": null,
+        "scoreAway": null
+      },
+      "last": {
         "date": "2026-11-29T17:30:00",
         "journee": "9",
         "home": "ABB CORNEBARRIEU 2",
@@ -140,27 +154,13 @@
         "opponent": "BLAGNAC BASKET CLUB",
         "venue": "ESPACE SPORTIF P. de COUBERTIN",
         "address": "Chemin des Ambrits",
-        "played": false,
-        "postponed": false,
-        "scoreHome": null,
-        "scoreAway": null
-      },
-      "last": {
-        "date": "2026-11-22T15:30:00",
-        "journee": "8",
-        "home": "BLAGNAC OCCITANIE BASKET CLUB",
-        "away": "ABB CORNEBARRIEU 2",
-        "isHome": false,
-        "opponent": "BLAGNAC OCCITANIE BASKET CLUB",
-        "venue": "GYMNASE ANDROMEDE",
-        "address": "Chemin du FERRADOU",
         "played": true,
         "postponed": false,
         "scoreHome": 70,
-        "scoreAway": 51
+        "scoreAway": 91
       },
       "count": 22,
-      "updatedAt": "2026-11-29T02:42:06+00:00"
+      "updatedAt": "2026-11-29T22:18:59+00:00"
     },
     "u18f": {
       "next": {
@@ -192,7 +192,7 @@
         "scoreAway": 63
       },
       "count": 14,
-      "updatedAt": "2026-11-29T02:42:06+00:00"
+      "updatedAt": "2026-11-29T22:18:59+00:00"
     },
     "u18g": {
       "next": {
@@ -224,7 +224,7 @@
         "scoreAway": 70
       },
       "count": 14,
-      "updatedAt": "2026-11-29T02:42:06+00:00"
+      "updatedAt": "2026-11-29T22:18:59+00:00"
     },
     "u15f": {
       "next": {
@@ -256,7 +256,7 @@
         "scoreAway": 25
       },
       "count": 14,
-      "updatedAt": "2026-11-29T02:42:06+00:00"
+      "updatedAt": "2026-11-29T22:18:59+00:00"
     },
     "u15g": {
       "next": {
@@ -288,7 +288,7 @@
         "scoreAway": 75
       },
       "count": 14,
-      "updatedAt": "2026-11-29T02:42:06+00:00"
+      "updatedAt": "2026-11-29T22:18:59+00:00"
     },
     "u13f": {
       "next": {
@@ -320,11 +320,11 @@
         "scoreAway": 34
       },
       "count": 14,
-      "updatedAt": "2026-11-29T02:42:06+00:00"
+      "updatedAt": "2026-11-29T22:18:59+00:00"
     },
     "u13g1": {
       "next": {
-        "date": "2026-12-05T13:00:00",
+        "date": "2026-12-05T14:30:00",
         "journee": "4",
         "home": "ABB CORNEBARRIEU",
         "away": "US BASKET L'ISLE JOURDAIN",
@@ -352,11 +352,11 @@
         "scoreAway": 47
       },
       "count": 14,
-      "updatedAt": "2026-11-29T02:42:06+00:00"
+      "updatedAt": "2026-11-29T22:18:59+00:00"
     },
     "u13g2": {
       "next": {
-        "date": "2026-12-05T14:30:00",
+        "date": "2026-12-05T16:00:00",
         "journee": "4",
         "home": "ABB CORNEBARRIEU 2",
         "away": "BLAGNAC OCCITANIE BASKET CLUB 2",
@@ -384,7 +384,7 @@
         "scoreAway": 27
       },
       "count": 12,
-      "updatedAt": "2026-11-29T02:42:06+00:00"
+      "updatedAt": "2026-11-29T22:18:59+00:00"
     },
     "u11f": {
       "next": {
@@ -416,7 +416,7 @@
         "scoreAway": 15
       },
       "count": 4,
-      "updatedAt": "2026-11-29T02:42:06+00:00"
+      "updatedAt": "2026-11-29T22:18:59+00:00"
     },
     "u11m": {
       "next": {
@@ -448,7 +448,7 @@
         "scoreAway": 19
       },
       "count": 5,
-      "updatedAt": "2026-11-29T02:42:06+00:00"
+      "updatedAt": "2026-11-29T22:18:59+00:00"
     }
   }
 }
