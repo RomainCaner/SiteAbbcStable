@@ -1,6 +1,6 @@
 {
   "_comment": "Classements produits automatiquement par scripts/fetch_standings.py depuis l'API FFBB. NE PAS EDITER A LA MAIN : le fichier est reecrit a chaque execution du workflow .github/workflows/classements.yml.",
-  "updatedAt": "2026-11-26T03:48:24+00:00",
+  "updatedAt": "2026-11-29T02:42:06+00:00",
   "teams": {
     "sf1": {
       "competition": "Nationale 3",
@@ -151,7 +151,7 @@
         }
       ],
       "source": "API FFBB, poule 200000003054399",
-      "updatedAt": "2026-11-26T03:48:24+00:00"
+      "updatedAt": "2026-11-29T02:42:06+00:00"
     },
     "sf2": {
       "competition": "Régionale 2",
@@ -278,7 +278,7 @@
         }
       ],
       "source": "API FFBB, poule 200000003054806",
-      "updatedAt": "2026-11-26T03:48:24+00:00"
+      "updatedAt": "2026-11-29T02:42:06+00:00"
     },
     "sf3": {
       "competition": "Pré-régionale",
@@ -429,7 +429,7 @@
         }
       ],
       "source": "API FFBB, poule 200000003054392",
-      "updatedAt": "2026-11-26T03:48:24+00:00"
+      "updatedAt": "2026-11-29T02:42:06+00:00"
     },
     "sg1": {
       "competition": "Régionale 2",
@@ -448,6 +448,54 @@
         },
         {
           "rank": 2,
+          "team": "FROUZINS ATHLETIC CLUB",
+          "points": 13,
+          "played": 8,
+          "won": 5,
+          "lost": 3,
+          "scored": 669,
+          "conceded": 648,
+          "diff": 21,
+          "isClub": false
+        },
+        {
+          "rank": 3,
+          "team": "E.S. TOULOUSE CASSELARDIT",
+          "points": 12,
+          "played": 7,
+          "won": 5,
+          "lost": 2,
+          "scored": 534,
+          "conceded": 480,
+          "diff": 54,
+          "isClub": false
+        },
+        {
+          "rank": 4,
+          "team": "BASKET CLUB DE ROQUETTES",
+          "points": 12,
+          "played": 7,
+          "won": 5,
+          "lost": 2,
+          "scored": 540,
+          "conceded": 494,
+          "diff": 46,
+          "isClub": false
+        },
+        {
+          "rank": 5,
+          "team": "J.S.C BASKET",
+          "points": 12,
+          "played": 8,
+          "won": 4,
+          "lost": 4,
+          "scored": 623,
+          "conceded": 636,
+          "diff": -13,
+          "isClub": false
+        },
+        {
+          "rank": 6,
           "team": "B. LABEGE AUZEVILLE CLUB",
           "points": 11,
           "played": 6,
@@ -459,55 +507,19 @@
           "isClub": false
         },
         {
-          "rank": 3,
-          "team": "BASKET CLUB DE ROQUETTES",
-          "points": 11,
-          "played": 6,
-          "won": 5,
-          "lost": 1,
-          "scored": 462,
-          "conceded": 410,
-          "diff": 52,
-          "isClub": false
-        },
-        {
-          "rank": 4,
-          "team": "FROUZINS ATHLETIC CLUB",
-          "points": 11,
-          "played": 7,
-          "won": 4,
-          "lost": 3,
-          "scored": 585,
-          "conceded": 570,
-          "diff": 15,
-          "isClub": false
-        },
-        {
-          "rank": 5,
-          "team": "J.S.C BASKET",
-          "points": 10,
-          "played": 7,
-          "won": 3,
-          "lost": 4,
-          "scored": 525,
-          "conceded": 562,
-          "diff": -37,
-          "isClub": false
-        },
-        {
-          "rank": 6,
-          "team": "E.S. TOULOUSE CASSELARDIT",
-          "points": 10,
-          "played": 6,
-          "won": 4,
-          "lost": 2,
-          "scored": 452,
-          "conceded": 426,
-          "diff": 26,
-          "isClub": false
-        },
-        {
           "rank": 7,
+          "team": "ABB CORNEBARRIEU",
+          "points": 10,
+          "played": 8,
+          "won": 2,
+          "lost": 6,
+          "scored": 574,
+          "conceded": 598,
+          "diff": -24,
+          "isClub": true
+        },
+        {
+          "rank": 8,
           "team": "IE - AUCH BASKET CLUB",
           "points": 9,
           "played": 6,
@@ -519,51 +531,39 @@
           "isClub": false
         },
         {
-          "rank": 8,
-          "team": "ABB CORNEBARRIEU",
+          "rank": 9,
+          "team": "SEMEAC OLYMPIQUE",
           "points": 9,
           "played": 7,
           "won": 2,
           "lost": 5,
-          "scored": 500,
-          "conceded": 500,
-          "diff": 0,
-          "isClub": true
-        },
-        {
-          "rank": 9,
-          "team": "BASKET CLUB LEGUEVINOIS",
-          "points": 8,
-          "played": 6,
-          "won": 2,
-          "lost": 4,
-          "scored": 429,
-          "conceded": 476,
-          "diff": -47,
+          "scored": 516,
+          "conceded": 545,
+          "diff": -29,
           "isClub": false
         },
         {
           "rank": 10,
-          "team": "SEMEAC OLYMPIQUE",
-          "points": 7,
-          "played": 6,
-          "won": 1,
+          "team": "BASKET CLUB LEGUEVINOIS",
+          "points": 9,
+          "played": 7,
+          "won": 2,
           "lost": 5,
-          "scored": 443,
-          "conceded": 485,
-          "diff": -42,
+          "scored": 489,
+          "conceded": 549,
+          "diff": -60,
           "isClub": false
         },
         {
           "rank": 11,
           "team": "BASKET CLUB OSSUNOIS",
-          "points": 6,
-          "played": 6,
+          "points": 7,
+          "played": 7,
           "won": 0,
-          "lost": 6,
-          "scored": 419,
-          "conceded": 483,
-          "diff": -64,
+          "lost": 7,
+          "scored": 473,
+          "conceded": 565,
+          "diff": -92,
           "isClub": false
         },
         {
@@ -580,7 +580,7 @@
         }
       ],
       "source": "API FFBB, poule 200000003054822",
-      "updatedAt": "2026-11-26T03:48:24+00:00"
+      "updatedAt": "2026-11-29T02:42:06+00:00"
     },
     "sg2": {
       "competition": "Départementale 2",
@@ -731,7 +731,7 @@
         }
       ],
       "source": "API FFBB, poule 200000003054393",
-      "updatedAt": "2026-11-26T03:48:24+00:00"
+      "updatedAt": "2026-11-29T02:42:06+00:00"
     },
     "u18f": {
       "competition": "Départementale U18",
@@ -739,53 +739,65 @@
         {
           "rank": 1,
           "team": "MAZERES BASKET CLUB",
-          "points": 4,
-          "played": 2,
-          "won": 2,
+          "points": 6,
+          "played": 3,
+          "won": 3,
           "lost": 0,
-          "scored": 137,
-          "conceded": 81,
-          "diff": 56,
+          "scored": 205,
+          "conceded": 128,
+          "diff": 77,
           "isClub": false
         },
         {
           "rank": 2,
           "team": "ABB CORNEBARRIEU",
-          "points": 4,
-          "played": 2,
+          "points": 5,
+          "played": 3,
           "won": 2,
-          "lost": 0,
-          "scored": 137,
-          "conceded": 107,
-          "diff": 30,
+          "lost": 1,
+          "scored": 198,
+          "conceded": 170,
+          "diff": 28,
           "isClub": true
         },
         {
           "rank": 3,
-          "team": "BASKET CLUB VERFEILLOIS",
-          "points": 3,
-          "played": 2,
-          "won": 1,
+          "team": "TLSE CHEMINOTS MARENGO SP",
+          "points": 5,
+          "played": 3,
+          "won": 2,
           "lost": 1,
-          "scored": 124,
-          "conceded": 115,
-          "diff": 9,
+          "scored": 150,
+          "conceded": 149,
+          "diff": 1,
           "isClub": false
         },
         {
           "rank": 4,
           "team": "VACQUIERS BOULOC BASKET",
-          "points": 3,
-          "played": 2,
-          "won": 1,
+          "points": 5,
+          "played": 3,
+          "won": 2,
           "lost": 1,
-          "scored": 116,
-          "conceded": 118,
-          "diff": -2,
+          "scored": 179,
+          "conceded": 179,
+          "diff": 0,
           "isClub": false
         },
         {
           "rank": 5,
+          "team": "BASKET CLUB VERFEILLOIS",
+          "points": 4,
+          "played": 3,
+          "won": 1,
+          "lost": 2,
+          "scored": 169,
+          "conceded": 168,
+          "diff": 1,
+          "isClub": false
+        },
+        {
+          "rank": 6,
           "team": "TOULOUSE METROPOLE BASKET",
           "points": 3,
           "played": 2,
@@ -797,27 +809,15 @@
           "isClub": false
         },
         {
-          "rank": 6,
-          "team": "TLSE CHEMINOTS MARENGO SP",
-          "points": 3,
-          "played": 2,
-          "won": 1,
-          "lost": 1,
-          "scored": 97,
-          "conceded": 104,
-          "diff": -7,
-          "isClub": false
-        },
-        {
           "rank": 7,
           "team": "UNION SPORTIVE AUSSONNAISE",
-          "points": 2,
-          "played": 2,
+          "points": 3,
+          "played": 3,
           "won": 0,
-          "lost": 2,
-          "scored": 114,
-          "conceded": 143,
-          "diff": -29,
+          "lost": 3,
+          "scored": 161,
+          "conceded": 211,
+          "diff": -50,
           "isClub": false
         },
         {
@@ -834,7 +834,7 @@
         }
       ],
       "source": "API FFBB, poule 200000003063432",
-      "updatedAt": "2026-11-26T03:48:24+00:00"
+      "updatedAt": "2026-11-29T02:42:06+00:00"
     },
     "u18g": {
       "competition": "Régionale 2",
@@ -854,17 +854,29 @@
         {
           "rank": 2,
           "team": "ABB CORNEBARRIEU",
-          "points": 5,
-          "played": 3,
+          "points": 6,
+          "played": 4,
           "won": 2,
-          "lost": 1,
-          "scored": 270,
-          "conceded": 183,
-          "diff": 87,
+          "lost": 2,
+          "scored": 323,
+          "conceded": 253,
+          "diff": 70,
           "isClub": true
         },
         {
           "rank": 3,
+          "team": "IE - VALENCE CONDOM GERS BASKET",
+          "points": 5,
+          "played": 3,
+          "won": 2,
+          "lost": 1,
+          "scored": 236,
+          "conceded": 214,
+          "diff": 22,
+          "isClub": false
+        },
+        {
+          "rank": 4,
           "team": "IE - TOAC BASKET",
           "points": 3,
           "played": 2,
@@ -876,7 +888,7 @@
           "isClub": false
         },
         {
-          "rank": 4,
+          "rank": 5,
           "team": "BLAGNAC BASKET CLUB",
           "points": 3,
           "played": 2,
@@ -885,18 +897,6 @@
           "scored": 169,
           "conceded": 160,
           "diff": 9,
-          "isClub": false
-        },
-        {
-          "rank": 5,
-          "team": "IE - VALENCE CONDOM GERS BASKET",
-          "points": 3,
-          "played": 2,
-          "won": 1,
-          "lost": 1,
-          "scored": 166,
-          "conceded": 161,
-          "diff": 5,
           "isClub": false
         },
         {
@@ -937,13 +937,25 @@
         }
       ],
       "source": "API FFBB, poule 200000003063317",
-      "updatedAt": "2026-11-26T03:48:24+00:00"
+      "updatedAt": "2026-11-29T02:42:06+00:00"
     },
     "u15f": {
       "competition": "Départementale 3",
       "rows": [
         {
           "rank": 1,
+          "team": "MONTASTRUC BASKET CLUB",
+          "points": 6,
+          "played": 3,
+          "won": 3,
+          "lost": 0,
+          "scored": 168,
+          "conceded": 97,
+          "diff": 71,
+          "isClub": false
+        },
+        {
+          "rank": 2,
           "team": "ABB CORNEBARRIEU",
           "points": 6,
           "played": 3,
@@ -955,19 +967,55 @@
           "isClub": true
         },
         {
-          "rank": 2,
-          "team": "MONTASTRUC BASKET CLUB",
-          "points": 4,
-          "played": 2,
+          "rank": 3,
+          "team": "IE - TOAC BASKET",
+          "points": 5,
+          "played": 3,
           "won": 2,
-          "lost": 0,
-          "scored": 106,
-          "conceded": 52,
-          "diff": 54,
+          "lost": 1,
+          "scored": 142,
+          "conceded": 109,
+          "diff": 33,
           "isClub": false
         },
         {
-          "rank": 3,
+          "rank": 4,
+          "team": "FENOUILLET BASKET CLUB",
+          "points": 4,
+          "played": 3,
+          "won": 1,
+          "lost": 2,
+          "scored": 123,
+          "conceded": 141,
+          "diff": -18,
+          "isClub": false
+        },
+        {
+          "rank": 5,
+          "team": "BLAGNAC BASKET CLUB",
+          "points": 4,
+          "played": 3,
+          "won": 1,
+          "lost": 2,
+          "scored": 135,
+          "conceded": 161,
+          "diff": -26,
+          "isClub": false
+        },
+        {
+          "rank": 6,
+          "team": "LAUNAGUET BASKET CLUB",
+          "points": 4,
+          "played": 3,
+          "won": 1,
+          "lost": 2,
+          "scored": 95,
+          "conceded": 139,
+          "diff": -44,
+          "isClub": false
+        },
+        {
+          "rank": 7,
           "team": "VACQUIERS BOULOC BASKET",
           "points": 4,
           "played": 3,
@@ -979,74 +1027,38 @@
           "isClub": false
         },
         {
-          "rank": 4,
-          "team": "FENOUILLET BASKET CLUB",
-          "points": 3,
-          "played": 2,
-          "won": 1,
-          "lost": 1,
-          "scored": 91,
-          "conceded": 82,
-          "diff": 9,
-          "isClub": false
-        },
-        {
-          "rank": 5,
-          "team": "IE - TOAC BASKET",
-          "points": 3,
-          "played": 2,
-          "won": 1,
-          "lost": 1,
-          "scored": 83,
-          "conceded": 77,
-          "diff": 6,
-          "isClub": false
-        },
-        {
-          "rank": 6,
-          "team": "BLAGNAC BASKET CLUB",
-          "points": 3,
-          "played": 2,
-          "won": 1,
-          "lost": 1,
-          "scored": 90,
-          "conceded": 99,
-          "diff": -9,
-          "isClub": false
-        },
-        {
-          "rank": 7,
-          "team": "IE - CTC BAB'SS",
-          "points": 2,
-          "played": 2,
-          "won": 0,
-          "lost": 2,
-          "scored": 77,
-          "conceded": 100,
-          "diff": -23,
-          "isClub": false
-        },
-        {
           "rank": 8,
-          "team": "LAUNAGUET BASKET CLUB",
-          "points": 2,
-          "played": 2,
+          "team": "IE - CTC BAB'SS",
+          "points": 3,
+          "played": 3,
           "won": 0,
-          "lost": 2,
-          "scored": 55,
-          "conceded": 107,
-          "diff": -52,
+          "lost": 3,
+          "scored": 109,
+          "conceded": 140,
+          "diff": -31,
           "isClub": false
         }
       ],
       "source": "API FFBB, poule 200000003057766",
-      "updatedAt": "2026-11-26T03:48:24+00:00"
+      "updatedAt": "2026-11-29T02:42:06+00:00"
     },
     "u15g": {
       "competition": "Départementale 2",
       "rows": [
         {
           "rank": 1,
+          "team": "ABB CORNEBARRIEU",
+          "points": 6,
+          "played": 3,
+          "won": 3,
+          "lost": 0,
+          "scored": 202,
+          "conceded": 168,
+          "diff": 34,
+          "isClub": true
+        },
+        {
+          "rank": 2,
           "team": "SAINT JORY BASKET",
           "points": 4,
           "played": 2,
@@ -1058,7 +1070,7 @@
           "isClub": false
         },
         {
-          "rank": 2,
+          "rank": 3,
           "team": "MONTASTRUC BASKET CLUB",
           "points": 4,
           "played": 2,
@@ -1070,19 +1082,19 @@
           "isClub": false
         },
         {
-          "rank": 3,
-          "team": "ABB CORNEBARRIEU",
+          "rank": 4,
+          "team": "E.S. TOULOUSE CASSELARDIT",
           "points": 4,
-          "played": 2,
-          "won": 2,
-          "lost": 0,
-          "scored": 127,
-          "conceded": 116,
-          "diff": 11,
-          "isClub": true
+          "played": 3,
+          "won": 1,
+          "lost": 2,
+          "scored": 130,
+          "conceded": 161,
+          "diff": -31,
+          "isClub": false
         },
         {
-          "rank": 4,
+          "rank": 5,
           "team": "VILLEMUR BASKET CLUB",
           "points": 3,
           "played": 2,
@@ -1091,18 +1103,6 @@
           "scored": 85,
           "conceded": 87,
           "diff": -2,
-          "isClub": false
-        },
-        {
-          "rank": 5,
-          "team": "E.S. TOULOUSE CASSELARDIT",
-          "points": 3,
-          "played": 2,
-          "won": 1,
-          "lost": 1,
-          "scored": 78,
-          "conceded": 86,
-          "diff": -8,
           "isClub": false
         },
         {
@@ -1143,13 +1143,37 @@
         }
       ],
       "source": "API FFBB, poule 200000003063431",
-      "updatedAt": "2026-11-26T03:48:24+00:00"
+      "updatedAt": "2026-11-29T02:42:06+00:00"
     },
     "u13f": {
       "competition": "Départementale 3",
       "rows": [
         {
           "rank": 1,
+          "team": "IE - TOAC BASKET",
+          "points": 6,
+          "played": 3,
+          "won": 3,
+          "lost": 0,
+          "scored": 119,
+          "conceded": 82,
+          "diff": 37,
+          "isClub": false
+        },
+        {
+          "rank": 2,
+          "team": "B. LABEGE AUZEVILLE CLUB",
+          "points": 5,
+          "played": 3,
+          "won": 2,
+          "lost": 1,
+          "scored": 110,
+          "conceded": 76,
+          "diff": 34,
+          "isClub": false
+        },
+        {
+          "rank": 3,
           "team": "ABB CORNEBARRIEU",
           "points": 4,
           "played": 2,
@@ -1161,19 +1185,19 @@
           "isClub": true
         },
         {
-          "rank": 2,
-          "team": "IE - TOAC BASKET",
+          "rank": 4,
+          "team": "VACQUIERS BOULOC BASKET",
           "points": 4,
-          "played": 2,
-          "won": 2,
-          "lost": 0,
-          "scored": 75,
-          "conceded": 55,
-          "diff": 20,
+          "played": 3,
+          "won": 1,
+          "lost": 2,
+          "scored": 105,
+          "conceded": 109,
+          "diff": -4,
           "isClub": false
         },
         {
-          "rank": 3,
+          "rank": 5,
           "team": "IE - CTC GRISOLL CASTELBALL - CASTELBALL CITY",
           "points": 3,
           "played": 2,
@@ -1185,7 +1209,7 @@
           "isClub": false
         },
         {
-          "rank": 4,
+          "rank": 6,
           "team": "AS AYGUESVIVOISE",
           "points": 3,
           "played": 2,
@@ -1197,39 +1221,15 @@
           "isClub": false
         },
         {
-          "rank": 5,
-          "team": "B. LABEGE AUZEVILLE CLUB",
-          "points": 3,
-          "played": 2,
-          "won": 1,
-          "lost": 1,
-          "scored": 76,
-          "conceded": 59,
-          "diff": 17,
-          "isClub": false
-        },
-        {
-          "rank": 6,
-          "team": "VACQUIERS BOULOC BASKET",
-          "points": 3,
-          "played": 2,
-          "won": 1,
-          "lost": 1,
-          "scored": 78,
-          "conceded": 65,
-          "diff": 13,
-          "isClub": false
-        },
-        {
           "rank": 7,
           "team": "E.S. TOULOUSE CASSELARDIT",
-          "points": 2,
-          "played": 2,
+          "points": 3,
+          "played": 3,
           "won": 0,
-          "lost": 2,
-          "scored": 31,
-          "conceded": 131,
-          "diff": -100,
+          "lost": 3,
+          "scored": 48,
+          "conceded": 165,
+          "diff": -117,
           "isClub": false
         },
         {
@@ -1246,7 +1246,7 @@
         }
       ],
       "source": "API FFBB, poule 200000003057765",
-      "updatedAt": "2026-11-26T03:48:24+00:00"
+      "updatedAt": "2026-11-29T02:42:06+00:00"
     },
     "u13g1": {
       "competition": "Départementale 2",
@@ -1254,102 +1254,102 @@
         {
           "rank": 1,
           "team": "BLAGNAC BASKET CLUB",
-          "points": 4,
-          "played": 2,
-          "won": 2,
+          "points": 6,
+          "played": 3,
+          "won": 3,
           "lost": 0,
-          "scored": 111,
-          "conceded": 51,
-          "diff": 60,
+          "scored": 156,
+          "conceded": 81,
+          "diff": 75,
           "isClub": false
         },
         {
           "rank": 2,
           "team": "ABB CORNEBARRIEU",
-          "points": 4,
-          "played": 2,
-          "won": 2,
+          "points": 6,
+          "played": 3,
+          "won": 3,
           "lost": 0,
-          "scored": 90,
-          "conceded": 46,
-          "diff": 44,
+          "scored": 137,
+          "conceded": 85,
+          "diff": 52,
           "isClub": true
         },
         {
           "rank": 3,
-          "team": "US BASKET L'ISLE JOURDAIN",
-          "points": 4,
-          "played": 2,
+          "team": "IE - TOULOUSE LARDENNE BASKET",
+          "points": 5,
+          "played": 3,
           "won": 2,
-          "lost": 0,
-          "scored": 93,
-          "conceded": 76,
-          "diff": 17,
+          "lost": 1,
+          "scored": 141,
+          "conceded": 125,
+          "diff": 16,
           "isClub": false
         },
         {
           "rank": 4,
-          "team": "IE - TOULOUSE LARDENNE BASKET",
-          "points": 3,
-          "played": 2,
-          "won": 1,
+          "team": "US BASKET L'ISLE JOURDAIN",
+          "points": 5,
+          "played": 3,
+          "won": 2,
           "lost": 1,
-          "scored": 94,
-          "conceded": 96,
-          "diff": -2,
+          "scored": 123,
+          "conceded": 121,
+          "diff": 2,
           "isClub": false
         },
         {
           "rank": 5,
-          "team": "BASKET BRAX",
-          "points": 3,
-          "played": 2,
+          "team": "IE - CTC GRISOLL CASTELBALL - CASTELBALL CITY",
+          "points": 4,
+          "played": 3,
           "won": 1,
-          "lost": 1,
-          "scored": 93,
-          "conceded": 88,
-          "diff": 5,
+          "lost": 2,
+          "scored": 89,
+          "conceded": 124,
+          "diff": -35,
           "isClub": false
         },
         {
           "rank": 6,
-          "team": "E.S. TOULOUSE CASSELARDIT",
-          "points": 2,
-          "played": 2,
-          "won": 0,
+          "team": "BASKET BRAX",
+          "points": 4,
+          "played": 3,
+          "won": 1,
           "lost": 2,
-          "scored": 71,
-          "conceded": 100,
-          "diff": -29,
+          "scored": 128,
+          "conceded": 130,
+          "diff": -2,
           "isClub": false
         },
         {
           "rank": 7,
-          "team": "IE - CTC GRISOLL CASTELBALL - CASTELBALL CITY",
-          "points": 2,
-          "played": 2,
+          "team": "E.S. TOULOUSE CASSELARDIT",
+          "points": 3,
+          "played": 3,
           "won": 0,
-          "lost": 2,
-          "scored": 47,
-          "conceded": 89,
-          "diff": -42,
+          "lost": 3,
+          "scored": 110,
+          "conceded": 147,
+          "diff": -37,
           "isClub": false
         },
         {
           "rank": 8,
           "team": "U.S. COLOMIERS BASKET",
-          "points": 2,
-          "played": 2,
+          "points": 3,
+          "played": 3,
           "won": 0,
-          "lost": 2,
-          "scored": 49,
-          "conceded": 102,
-          "diff": -53,
+          "lost": 3,
+          "scored": 78,
+          "conceded": 149,
+          "diff": -71,
           "isClub": false
         }
       ],
       "source": "API FFBB, poule 200000003063421",
-      "updatedAt": "2026-11-26T03:48:24+00:00"
+      "updatedAt": "2026-11-29T02:42:06+00:00"
     },
     "u13g2": {
       "competition": "Départementale 3",
@@ -1357,61 +1357,61 @@
         {
           "rank": 1,
           "team": "U.S. COLOMIERS BASKET",
-          "points": 4,
-          "played": 2,
-          "won": 2,
+          "points": 6,
+          "played": 3,
+          "won": 3,
           "lost": 0,
-          "scored": 95,
-          "conceded": 39,
-          "diff": 56,
+          "scored": 141,
+          "conceded": 66,
+          "diff": 75,
           "isClub": false
         },
         {
           "rank": 2,
           "team": "UNION SPORTIVE PIBRACAISE",
-          "points": 3,
-          "played": 2,
-          "won": 1,
+          "points": 5,
+          "played": 3,
+          "won": 2,
           "lost": 1,
-          "scored": 63,
-          "conceded": 55,
-          "diff": 8,
+          "scored": 106,
+          "conceded": 79,
+          "diff": 27,
           "isClub": false
         },
         {
           "rank": 3,
-          "team": "ABB CORNEBARRIEU",
-          "points": 3,
+          "team": "BASKET CLUB LEGUEVINOIS",
+          "points": 4,
           "played": 2,
-          "won": 1,
-          "lost": 1,
-          "scored": 56,
-          "conceded": 49,
-          "diff": 7,
-          "isClub": true
-        },
-        {
-          "rank": 4,
-          "team": "BLAGNAC OCCITANIE BASKET CLUB",
-          "points": 3,
-          "played": 2,
-          "won": 1,
-          "lost": 1,
-          "scored": 54,
-          "conceded": 80,
-          "diff": -26,
+          "won": 2,
+          "lost": 0,
+          "scored": 90,
+          "conceded": 23,
+          "diff": 67,
           "isClub": false
         },
         {
-          "rank": 5,
-          "team": "BASKET CLUB LEGUEVINOIS",
-          "points": 2,
-          "played": 1,
+          "rank": 4,
+          "team": "ABB CORNEBARRIEU",
+          "points": 4,
+          "played": 3,
           "won": 1,
-          "lost": 0,
-          "scored": 33,
-          "conceded": 23,
-          "diff": 10,
+          "lost": 2,
+          "scored": 83,
+          "conceded": 95,
+          "diff": -12,
+          "isClub": true
+        },
+        {
+          "rank": 5,
+          "team": "BLAGNAC OCCITANIE BASKET CLUB",
+          "points": 4,
+          "played": 3,
+          "won": 1,
+          "lost": 2,
+          "scored": 78,
+          "conceded": 123,
+          "diff": -45,
           "isClub": false
         },
         {
@@ -1429,24 +1429,60 @@
         {
           "rank": 7,
           "team": "FENOUILLET BASKET CLUB",
-          "points": 1,
-          "played": 1,
+          "points": 2,
+          "played": 2,
           "won": 0,
-          "lost": 1,
+          "lost": 2,
           "scored": 14,
-          "conceded": 40,
-          "diff": -26,
+          "conceded": 97,
+          "diff": -83,
           "isClub": false
         }
       ],
       "source": "API FFBB, poule 200000003066227",
-      "updatedAt": "2026-11-26T03:48:24+00:00"
+      "updatedAt": "2026-11-29T02:42:06+00:00"
     },
     "u11f": {
       "competition": "Départementale U11",
       "rows": [
         {
           "rank": 1,
+          "team": "BLAGNAC BASKET CLUB",
+          "points": 6,
+          "played": 2,
+          "won": 2,
+          "lost": 0,
+          "scored": 37,
+          "conceded": 27,
+          "diff": 10,
+          "isClub": false
+        },
+        {
+          "rank": 2,
+          "team": "J.S.C BASKET",
+          "points": 4,
+          "played": 2,
+          "won": 0,
+          "lost": 0,
+          "scored": 32,
+          "conceded": 32,
+          "diff": 0,
+          "isClub": false
+        },
+        {
+          "rank": 3,
+          "team": "ABB CORNEBARRIEU",
+          "points": 4,
+          "played": 3,
+          "won": 0,
+          "lost": 2,
+          "scored": 39,
+          "conceded": 57,
+          "diff": -18,
+          "isClub": true
+        },
+        {
+          "rank": 4,
           "team": "RACING PORTET BASKET",
           "points": 3,
           "played": 1,
@@ -1458,56 +1494,20 @@
           "isClub": false
         },
         {
-          "rank": 2,
-          "team": "BLAGNAC BASKET CLUB",
-          "points": 3,
-          "played": 1,
-          "won": 1,
-          "lost": 0,
-          "scored": 20,
-          "conceded": 12,
-          "diff": 8,
-          "isClub": false
-        },
-        {
-          "rank": 3,
-          "team": "ABB CORNEBARRIEU",
+          "rank": 5,
+          "team": "BASKET BRAX",
           "points": 3,
           "played": 2,
           "won": 0,
           "lost": 1,
-          "scored": 24,
-          "conceded": 40,
-          "diff": -16,
-          "isClub": true
-        },
-        {
-          "rank": 4,
-          "team": "J.S.C BASKET",
-          "points": 2,
-          "played": 1,
-          "won": 0,
-          "lost": 0,
-          "scored": 16,
-          "conceded": 16,
-          "diff": 0,
-          "isClub": false
-        },
-        {
-          "rank": 5,
-          "team": "BASKET BRAX",
-          "points": 1,
-          "played": 1,
-          "won": 0,
-          "lost": 1,
-          "scored": 12,
-          "conceded": 20,
+          "scored": 28,
+          "conceded": 36,
           "diff": -8,
           "isClub": false
         }
       ],
       "source": "API FFBB, poule 200000003062982",
-      "updatedAt": "2026-11-26T03:48:24+00:00"
+      "updatedAt": "2026-11-29T02:42:06+00:00"
     },
     "u11m": {
       "competition": "Départementale U11",
@@ -1538,7 +1538,7 @@
         }
       ],
       "source": "API FFBB, poule 200000003062986",
-      "updatedAt": "2026-11-26T03:48:24+00:00"
+      "updatedAt": "2026-11-29T02:42:06+00:00"
     }
   }
 }
