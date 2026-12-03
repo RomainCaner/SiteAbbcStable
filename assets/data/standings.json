@@ -1,6 +1,6 @@
 {
   "_comment": "Classements produits automatiquement par scripts/fetch_standings.py depuis l'API FFBB. NE PAS EDITER A LA MAIN : le fichier est reecrit a chaque execution du workflow .github/workflows/classements.yml.",
-  "updatedAt": "2026-11-29T22:18:59+00:00",
+  "updatedAt": "2026-12-03T21:13:03+00:00",
   "teams": {
     "sf1": {
       "competition": "Nationale 3",
@@ -120,21 +120,21 @@
           "played": 10,
           "won": 2,
           "lost": 8,
-          "scored": 596,
-          "conceded": 694,
-          "diff": -98,
+          "scored": 528,
+          "conceded": 645,
+          "diff": -117,
           "isClub": false
         },
         {
           "rank": 11,
           "team": "LONS BASKET",
-          "points": 12,
+          "points": 11,
           "played": 10,
           "won": 2,
-          "lost": 8,
-          "scored": 584,
-          "conceded": 688,
-          "diff": -104,
+          "lost": 7,
+          "scored": 535,
+          "conceded": 620,
+          "diff": -85,
           "isClub": false
         },
         {
@@ -151,7 +151,7 @@
         }
       ],
       "source": "API FFBB, poule 200000003054399",
-      "updatedAt": "2026-11-29T22:18:59+00:00"
+      "updatedAt": "2026-12-03T21:13:03+00:00"
     },
     "sf2": {
       "competition": "Régionale 2",
@@ -278,7 +278,7 @@
         }
       ],
       "source": "API FFBB, poule 200000003054806",
-      "updatedAt": "2026-11-29T22:18:59+00:00"
+      "updatedAt": "2026-12-03T21:13:03+00:00"
     },
     "sf3": {
       "competition": "Pré-régionale",
@@ -297,18 +297,6 @@
         },
         {
           "rank": 2,
-          "team": "BASKET CLUB LEGUEVINOIS",
-          "points": 16,
-          "played": 9,
-          "won": 7,
-          "lost": 2,
-          "scored": 590,
-          "conceded": 457,
-          "diff": 133,
-          "isClub": false
-        },
-        {
-          "rank": 3,
           "team": "ASTRO BASKET CLUB",
           "points": 16,
           "played": 9,
@@ -320,27 +308,39 @@
           "isClub": false
         },
         {
+          "rank": 3,
+          "team": "BASKET CLUB LEGUEVINOIS",
+          "points": 16,
+          "played": 9,
+          "won": 7,
+          "lost": 2,
+          "scored": 590,
+          "conceded": 457,
+          "diff": 133,
+          "isClub": false
+        },
+        {
           "rank": 4,
           "team": "BASKET CLUB DE ROQUETTES",
-          "points": 14,
-          "played": 8,
-          "won": 6,
+          "points": 16,
+          "played": 9,
+          "won": 7,
           "lost": 2,
-          "scored": 507,
-          "conceded": 441,
-          "diff": 66,
+          "scored": 591,
+          "conceded": 487,
+          "diff": 104,
           "isClub": false
         },
         {
           "rank": 5,
           "team": "BASKET CLUB FOUSSERETOIS MONDAVEZAN",
-          "points": 14,
-          "played": 8,
+          "points": 15,
+          "played": 9,
           "won": 6,
-          "lost": 2,
-          "scored": 444,
-          "conceded": 419,
-          "diff": 25,
+          "lost": 3,
+          "scored": 490,
+          "conceded": 503,
+          "diff": -13,
           "isClub": false
         },
         {
@@ -429,7 +429,7 @@
         }
       ],
       "source": "API FFBB, poule 200000003054392",
-      "updatedAt": "2026-11-29T22:18:59+00:00"
+      "updatedAt": "2026-12-03T21:13:03+00:00"
     },
     "sg1": {
       "competition": "Régionale 2",
@@ -580,7 +580,7 @@
         }
       ],
       "source": "API FFBB, poule 200000003054822",
-      "updatedAt": "2026-11-29T22:18:59+00:00"
+      "updatedAt": "2026-12-03T21:13:03+00:00"
     },
     "sg2": {
       "competition": "Départementale 2",
@@ -731,7 +731,7 @@
         }
       ],
       "source": "API FFBB, poule 200000003054393",
-      "updatedAt": "2026-11-29T22:18:59+00:00"
+      "updatedAt": "2026-12-03T21:13:03+00:00"
     },
     "u18f": {
       "competition": "Départementale U18",
@@ -834,7 +834,7 @@
         }
       ],
       "source": "API FFBB, poule 200000003063432",
-      "updatedAt": "2026-11-29T22:18:59+00:00"
+      "updatedAt": "2026-12-03T21:13:03+00:00"
     },
     "u18g": {
       "competition": "Régionale 2",
@@ -914,30 +914,30 @@
         {
           "rank": 7,
           "team": "MONTAUBAN BASKET CLUB",
-          "points": 2,
-          "played": 2,
-          "won": 0,
+          "points": 4,
+          "played": 3,
+          "won": 1,
           "lost": 2,
-          "scored": 122,
-          "conceded": 170,
-          "diff": -48,
+          "scored": 209,
+          "conceded": 226,
+          "diff": -17,
           "isClub": false
         },
         {
           "rank": 8,
           "team": "MOISSAC CASTELSARRASIN BB",
-          "points": 2,
-          "played": 2,
+          "points": 3,
+          "played": 3,
           "won": 0,
-          "lost": 2,
-          "scored": 114,
-          "conceded": 246,
-          "diff": -132,
+          "lost": 3,
+          "scored": 170,
+          "conceded": 333,
+          "diff": -163,
           "isClub": false
         }
       ],
       "source": "API FFBB, poule 200000003063317",
-      "updatedAt": "2026-11-29T22:18:59+00:00"
+      "updatedAt": "2026-12-03T21:13:03+00:00"
     },
     "u15f": {
       "competition": "Départementale 3",
@@ -1040,13 +1040,25 @@
         }
       ],
       "source": "API FFBB, poule 200000003057766",
-      "updatedAt": "2026-11-29T22:18:59+00:00"
+      "updatedAt": "2026-12-03T21:13:03+00:00"
     },
     "u15g": {
       "competition": "Départementale 2",
       "rows": [
         {
           "rank": 1,
+          "team": "SAINT JORY BASKET",
+          "points": 6,
+          "played": 3,
+          "won": 3,
+          "lost": 0,
+          "scored": 152,
+          "conceded": 116,
+          "diff": 36,
+          "isClub": false
+        },
+        {
+          "rank": 2,
           "team": "ABB CORNEBARRIEU",
           "points": 6,
           "played": 3,
@@ -1058,7 +1070,7 @@
           "isClub": true
         },
         {
-          "rank": 2,
+          "rank": 3,
           "team": "MONTASTRUC BASKET CLUB",
           "points": 6,
           "played": 3,
@@ -1070,7 +1082,7 @@
           "isClub": false
         },
         {
-          "rank": 3,
+          "rank": 4,
           "team": "BASKET CLUB LEGUEVINOIS",
           "points": 4,
           "played": 3,
@@ -1079,18 +1091,6 @@
           "scored": 170,
           "conceded": 129,
           "diff": 41,
-          "isClub": false
-        },
-        {
-          "rank": 4,
-          "team": "SAINT JORY BASKET",
-          "points": 4,
-          "played": 2,
-          "won": 2,
-          "lost": 0,
-          "scored": 101,
-          "conceded": 67,
-          "diff": 34,
           "isClub": false
         },
         {
@@ -1119,6 +1119,18 @@
         },
         {
           "rank": 7,
+          "team": "SAINT LYS OLYMPIQUE BASKET",
+          "points": 3,
+          "played": 3,
+          "won": 0,
+          "lost": 3,
+          "scored": 148,
+          "conceded": 158,
+          "diff": -10,
+          "isClub": false
+        },
+        {
+          "rank": 8,
           "team": "LAUNAGUET BASKET CLUB",
           "points": 3,
           "played": 3,
@@ -1128,28 +1140,28 @@
           "conceded": 214,
           "diff": -94,
           "isClub": false
-        },
-        {
-          "rank": 8,
-          "team": "SAINT LYS OLYMPIQUE BASKET",
-          "points": 2,
-          "played": 2,
-          "won": 0,
-          "lost": 2,
-          "scored": 99,
-          "conceded": 107,
-          "diff": -8,
-          "isClub": false
         }
       ],
       "source": "API FFBB, poule 200000003063431",
-      "updatedAt": "2026-11-29T22:18:59+00:00"
+      "updatedAt": "2026-12-03T21:13:03+00:00"
     },
     "u13f": {
       "competition": "Départementale 3",
       "rows": [
         {
           "rank": 1,
+          "team": "ABB CORNEBARRIEU",
+          "points": 6,
+          "played": 3,
+          "won": 3,
+          "lost": 0,
+          "scored": 175,
+          "conceded": 56,
+          "diff": 119,
+          "isClub": true
+        },
+        {
+          "rank": 2,
           "team": "IE - TOAC BASKET",
           "points": 6,
           "played": 3,
@@ -1161,7 +1173,19 @@
           "isClub": false
         },
         {
-          "rank": 2,
+          "rank": 3,
+          "team": "AS AYGUESVIVOISE",
+          "points": 5,
+          "played": 3,
+          "won": 2,
+          "lost": 1,
+          "scored": 146,
+          "conceded": 62,
+          "diff": 84,
+          "isClub": false
+        },
+        {
+          "rank": 4,
           "team": "B. LABEGE AUZEVILLE CLUB",
           "points": 5,
           "played": 3,
@@ -1173,19 +1197,19 @@
           "isClub": false
         },
         {
-          "rank": 3,
-          "team": "ABB CORNEBARRIEU",
+          "rank": 5,
+          "team": "IE - CTC GRISOLL CASTELBALL - CASTELBALL CITY",
           "points": 4,
-          "played": 2,
-          "won": 2,
-          "lost": 0,
-          "scored": 137,
-          "conceded": 32,
-          "diff": 105,
-          "isClub": true
+          "played": 3,
+          "won": 1,
+          "lost": 2,
+          "scored": 140,
+          "conceded": 85,
+          "diff": 55,
+          "isClub": false
         },
         {
-          "rank": 4,
+          "rank": 6,
           "team": "VACQUIERS BOULOC BASKET",
           "points": 4,
           "played": 3,
@@ -1194,30 +1218,6 @@
           "scored": 105,
           "conceded": 109,
           "diff": -4,
-          "isClub": false
-        },
-        {
-          "rank": 5,
-          "team": "IE - CTC GRISOLL CASTELBALL - CASTELBALL CITY",
-          "points": 3,
-          "played": 2,
-          "won": 1,
-          "lost": 1,
-          "scored": 116,
-          "conceded": 47,
-          "diff": 69,
-          "isClub": false
-        },
-        {
-          "rank": 6,
-          "team": "AS AYGUESVIVOISE",
-          "points": 3,
-          "played": 2,
-          "won": 1,
-          "lost": 1,
-          "scored": 99,
-          "conceded": 51,
-          "diff": 48,
           "isClub": false
         },
         {
@@ -1235,18 +1235,18 @@
         {
           "rank": 8,
           "team": "MONTASTRUC BASKET CLUB",
-          "points": 2,
-          "played": 2,
+          "points": 3,
+          "played": 3,
           "won": 0,
-          "lost": 2,
-          "scored": 13,
-          "conceded": 185,
-          "diff": -172,
+          "lost": 3,
+          "scored": 24,
+          "conceded": 232,
+          "diff": -208,
           "isClub": false
         }
       ],
       "source": "API FFBB, poule 200000003057765",
-      "updatedAt": "2026-11-29T22:18:59+00:00"
+      "updatedAt": "2026-12-03T21:13:03+00:00"
     },
     "u13g1": {
       "competition": "Départementale 2",
@@ -1349,7 +1349,7 @@
         }
       ],
       "source": "API FFBB, poule 200000003063421",
-      "updatedAt": "2026-11-29T22:18:59+00:00"
+      "updatedAt": "2026-12-03T21:13:03+00:00"
     },
     "u13g2": {
       "competition": "Départementale 3",
@@ -1440,7 +1440,7 @@
         }
       ],
       "source": "API FFBB, poule 200000003066227",
-      "updatedAt": "2026-11-29T22:18:59+00:00"
+      "updatedAt": "2026-12-03T21:13:03+00:00"
     },
     "u11f": {
       "competition": "Départementale U11",
@@ -1507,7 +1507,7 @@
         }
       ],
       "source": "API FFBB, poule 200000003062982",
-      "updatedAt": "2026-11-29T22:18:59+00:00"
+      "updatedAt": "2026-12-03T21:13:03+00:00"
     },
     "u11m": {
       "competition": "Départementale U11",
@@ -1538,7 +1538,7 @@
         }
       ],
       "source": "API FFBB, poule 200000003062986",
-      "updatedAt": "2026-11-29T22:18:59+00:00"
+      "updatedAt": "2026-12-03T21:13:03+00:00"
     }
   }
 }
