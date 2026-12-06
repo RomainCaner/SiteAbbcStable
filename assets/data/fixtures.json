@@ -1,6 +1,6 @@
 {
   "_comment": "Prochaine et derniere rencontre de chaque equipe, produites par scripts/fetch_standings.py depuis l'API FFBB. NE PAS EDITER A LA MAIN : le fichier est reecrit a chaque execution du workflow .github/workflows/classements.yml.",
-  "updatedAt": "2026-12-03T21:13:03+00:00",
+  "updatedAt": "2026-12-06T02:49:50+00:00",
   "teams": {
     "sf1": {
       "next": {
@@ -32,7 +32,7 @@
         "scoreAway": 78
       },
       "count": 22,
-      "updatedAt": "2026-12-03T21:13:03+00:00"
+      "updatedAt": "2026-12-06T02:49:50+00:00"
     },
     "sf2": {
       "next": {
@@ -64,7 +64,7 @@
         "scoreAway": 66
       },
       "count": 18,
-      "updatedAt": "2026-12-03T21:13:03+00:00"
+      "updatedAt": "2026-12-06T02:49:50+00:00"
     },
     "sf3": {
       "next": {
@@ -96,10 +96,24 @@
         "scoreAway": 33
       },
       "count": 22,
-      "updatedAt": "2026-12-03T21:13:03+00:00"
+      "updatedAt": "2026-12-06T02:49:50+00:00"
     },
     "sg1": {
       "next": {
+        "date": "2026-12-12T20:00:00",
+        "journee": "10",
+        "home": "FROUZINS ATHLETIC CLUB",
+        "away": "ABB CORNEBARRIEU",
+        "isHome": false,
+        "opponent": "FROUZINS ATHLETIC CLUB",
+        "venue": "GYMNASE POLYVALENT",
+        "address": "Rue Guillaume Berdeil",
+        "played": false,
+        "postponed": false,
+        "scoreHome": null,
+        "scoreAway": null
+      },
+      "last": {
         "date": "2026-12-05T20:30:00",
         "journee": "9",
         "home": "ABB CORNEBARRIEU",
@@ -108,27 +122,13 @@
         "opponent": "BASKET CLUB DE ROQUETTES",
         "venue": "ESPACE SPORTIF P. de COUBERTIN",
         "address": "Chemin des Ambrits",
-        "played": false,
-        "postponed": false,
-        "scoreHome": null,
-        "scoreAway": null
-      },
-      "last": {
-        "date": "2026-11-28T18:30:00",
-        "journee": "8",
-        "home": "J.S.C BASKET 2",
-        "away": "ABB CORNEBARRIEU",
-        "isHome": false,
-        "opponent": "J.S.C BASKET 2",
-        "venue": "GYMNASE JEAN BOUIN",
-        "address": "Rue du STADE",
         "played": true,
         "postponed": false,
-        "scoreHome": 98,
-        "scoreAway": 74
+        "scoreHome": 71,
+        "scoreAway": 79
       },
       "count": 22,
-      "updatedAt": "2026-12-03T21:13:03+00:00"
+      "updatedAt": "2026-12-06T02:49:50+00:00"
     },
     "sg2": {
       "next": {
@@ -160,10 +160,24 @@
         "scoreAway": 91
       },
       "count": 22,
-      "updatedAt": "2026-12-03T21:13:03+00:00"
+      "updatedAt": "2026-12-06T02:49:50+00:00"
     },
     "u18f": {
       "next": {
+        "date": "2026-12-12T14:00:00",
+        "journee": "5",
+        "home": "MAZERES BASKET CLUB",
+        "away": "ABB CORNEBARRIEU",
+        "isHome": false,
+        "opponent": "MAZERES BASKET CLUB",
+        "venue": "COMPLEXE SPORTIF DU COULOUMIER",
+        "address": "CHEMIN DU COULOUMIER",
+        "played": false,
+        "postponed": false,
+        "scoreHome": null,
+        "scoreAway": null
+      },
+      "last": {
         "date": "2026-12-05T17:15:00",
         "journee": "4",
         "home": "BASKET CLUB VERFEILLOIS 2",
@@ -172,27 +186,13 @@
         "opponent": "BASKET CLUB VERFEILLOIS 2",
         "venue": "GYMNASE FERNAND DAYDE",
         "address": "Place Marcel BERGE",
-        "played": false,
-        "postponed": false,
-        "scoreHome": null,
-        "scoreAway": null
-      },
-      "last": {
-        "date": "2026-11-28T14:00:00",
-        "journee": "3",
-        "home": "ABB CORNEBARRIEU",
-        "away": "VACQUIERS BOULOC BASKET 2",
-        "isHome": true,
-        "opponent": "VACQUIERS BOULOC BASKET 2",
-        "venue": "GYMNASE SAINT-EXUPERY",
-        "address": "Rue Georges SAND",
         "played": true,
         "postponed": false,
-        "scoreHome": 61,
-        "scoreAway": 63
+        "scoreHome": 50,
+        "scoreAway": 49
       },
       "count": 14,
-      "updatedAt": "2026-12-03T21:13:03+00:00"
+      "updatedAt": "2026-12-06T02:49:50+00:00"
     },
     "u18g": {
       "next": {
@@ -224,10 +224,24 @@
         "scoreAway": 70
       },
       "count": 14,
-      "updatedAt": "2026-12-03T21:13:03+00:00"
+      "updatedAt": "2026-12-06T02:49:50+00:00"
     },
     "u15f": {
       "next": {
+        "date": "2026-12-12T15:00:00",
+        "journee": "5",
+        "home": "LAUNAGUET BASKET CLUB",
+        "away": "ABB CORNEBARRIEU",
+        "isHome": false,
+        "opponent": "LAUNAGUET BASKET CLUB",
+        "venue": "GYMNASE LA PALANQUE",
+        "address": "Chemin de la Palanque",
+        "played": false,
+        "postponed": false,
+        "scoreHome": null,
+        "scoreAway": null
+      },
+      "last": {
         "date": "2026-12-05T12:45:00",
         "journee": "4",
         "home": "BLAGNAC BASKET CLUB",
@@ -236,30 +250,30 @@
         "opponent": "BLAGNAC BASKET CLUB",
         "venue": "GYMNASE MERMOZ",
         "address": "99 CHEMIN D'AUSSONNE",
+        "played": true,
+        "postponed": false,
+        "scoreHome": 49,
+        "scoreAway": 56
+      },
+      "count": 14,
+      "updatedAt": "2026-12-06T02:49:50+00:00"
+    },
+    "u15g": {
+      "next": {
+        "date": "2026-12-12T14:30:00",
+        "journee": "5",
+        "home": "BASKET CLUB LEGUEVINOIS",
+        "away": "ABB CORNEBARRIEU",
+        "isHome": false,
+        "opponent": "BASKET CLUB LEGUEVINOIS",
+        "venue": "SALLE OMNISPORTS CASTELNOUVEL",
+        "address": "14 avenue de CASTELNOUVEL",
         "played": false,
         "postponed": false,
         "scoreHome": null,
         "scoreAway": null
       },
       "last": {
-        "date": "2026-11-21T14:00:00",
-        "journee": "3",
-        "home": "ABB CORNEBARRIEU",
-        "away": "VACQUIERS BOULOC BASKET 3",
-        "isHome": true,
-        "opponent": "VACQUIERS BOULOC BASKET 3",
-        "venue": "GYMNASE SAINT-EXUPERY",
-        "address": "Rue Georges SAND",
-        "played": true,
-        "postponed": false,
-        "scoreHome": 65,
-        "scoreAway": 25
-      },
-      "count": 14,
-      "updatedAt": "2026-12-03T21:13:03+00:00"
-    },
-    "u15g": {
-      "next": {
         "date": "2026-12-05T17:30:00",
         "journee": "4",
         "home": "ABB CORNEBARRIEU",
@@ -268,30 +282,30 @@
         "opponent": "SAINT JORY BASKET",
         "venue": "ESPACE SPORTIF P. de COUBERTIN",
         "address": "Chemin des Ambrits",
+        "played": true,
+        "postponed": false,
+        "scoreHome": 53,
+        "scoreAway": 60
+      },
+      "count": 14,
+      "updatedAt": "2026-12-06T02:49:50+00:00"
+    },
+    "u13f": {
+      "next": {
+        "date": "2026-12-12T10:30:00",
+        "journee": "5",
+        "home": "VACQUIERS BOULOC BASKET 2",
+        "away": "ABB CORNEBARRIEU",
+        "isHome": false,
+        "opponent": "VACQUIERS BOULOC BASKET 2",
+        "venue": "SALLE ROBERT GARY",
+        "address": "Rue du PARC",
         "played": false,
         "postponed": false,
         "scoreHome": null,
         "scoreAway": null
       },
       "last": {
-        "date": "2026-11-28T15:00:00",
-        "journee": "3",
-        "home": "E.S. TOULOUSE CASSELARDIT",
-        "away": "ABB CORNEBARRIEU",
-        "isHome": false,
-        "opponent": "E.S. TOULOUSE CASSELARDIT",
-        "venue": "GYMNASE MARCEL CERDAN",
-        "address": "7 Chemin de la Cépière",
-        "played": true,
-        "postponed": false,
-        "scoreHome": 52,
-        "scoreAway": 75
-      },
-      "count": 14,
-      "updatedAt": "2026-12-03T21:13:03+00:00"
-    },
-    "u13f": {
-      "next": {
         "date": "2026-12-05T14:30:00",
         "journee": "4",
         "home": "ABB CORNEBARRIEU",
@@ -300,30 +314,30 @@
         "opponent": "AS AYGUESVIVOISE",
         "venue": "ESPACE SPORTIF P. de COUBERTIN",
         "address": "Chemin des Ambrits",
+        "played": true,
+        "postponed": false,
+        "scoreHome": 56,
+        "scoreAway": 21
+      },
+      "count": 14,
+      "updatedAt": "2026-12-06T02:49:50+00:00"
+    },
+    "u13g1": {
+      "next": {
+        "date": "2026-12-12T13:00:00",
+        "journee": "5",
+        "home": "ABB CORNEBARRIEU",
+        "away": "BLAGNAC BASKET CLUB",
+        "isHome": true,
+        "opponent": "BLAGNAC BASKET CLUB",
+        "venue": "ESPACE SPORTIF P. de COUBERTIN",
+        "address": "Chemin des Ambrits",
         "played": false,
         "postponed": false,
         "scoreHome": null,
         "scoreAway": null
       },
       "last": {
-        "date": "2026-11-28T15:30:00",
-        "journee": "3",
-        "home": "IE - CTC GRISOLL CASTELBALL - CASTELBALL CITY 2",
-        "away": "ABB CORNEBARRIEU",
-        "isHome": false,
-        "opponent": "IE - CTC GRISOLL CASTELBALL - CASTELBALL CITY 2",
-        "venue": "COMPLEXE SPORTIF ESPACE FONDADA",
-        "address": "1423 route de VILLENEUVE-LES-BOULOC",
-        "played": true,
-        "postponed": false,
-        "scoreHome": 24,
-        "scoreAway": 38
-      },
-      "count": 14,
-      "updatedAt": "2026-12-03T21:13:03+00:00"
-    },
-    "u13g1": {
-      "next": {
         "date": "2026-12-05T14:30:00",
         "journee": "4",
         "home": "ABB CORNEBARRIEU",
@@ -332,30 +346,30 @@
         "opponent": "US BASKET L'ISLE JOURDAIN",
         "venue": "ESPACE SPORTIF P. de COUBERTIN",
         "address": "Chemin des Ambrits",
+        "played": true,
+        "postponed": false,
+        "scoreHome": 54,
+        "scoreAway": 35
+      },
+      "count": 14,
+      "updatedAt": "2026-12-06T02:49:50+00:00"
+    },
+    "u13g2": {
+      "next": {
+        "date": "2026-12-12T14:30:00",
+        "journee": "5",
+        "home": "ABB CORNEBARRIEU 2",
+        "away": "UNION SPORTIVE PIBRACAISE 2",
+        "isHome": true,
+        "opponent": "UNION SPORTIVE PIBRACAISE 2",
+        "venue": "ESPACE SPORTIF P. de COUBERTIN",
+        "address": "Chemin des Ambrits",
         "played": false,
         "postponed": false,
         "scoreHome": null,
         "scoreAway": null
       },
       "last": {
-        "date": "2026-11-28T14:00:00",
-        "journee": "3",
-        "home": "E.S. TOULOUSE CASSELARDIT",
-        "away": "ABB CORNEBARRIEU",
-        "isHome": false,
-        "opponent": "E.S. TOULOUSE CASSELARDIT",
-        "venue": "GYMNASE DE LA CEPIERE",
-        "address": "RUE CHARLES MOULY",
-        "played": true,
-        "postponed": false,
-        "scoreHome": 39,
-        "scoreAway": 47
-      },
-      "count": 14,
-      "updatedAt": "2026-12-03T21:13:03+00:00"
-    },
-    "u13g2": {
-      "next": {
         "date": "2026-12-05T16:00:00",
         "journee": "4",
         "home": "ABB CORNEBARRIEU 2",
@@ -364,30 +378,17 @@
         "opponent": "BLAGNAC OCCITANIE BASKET CLUB 2",
         "venue": "ESPACE SPORTIF P. de COUBERTIN",
         "address": "Chemin des Ambrits",
-        "played": false,
-        "postponed": false,
-        "scoreHome": null,
-        "scoreAway": null
-      },
-      "last": {
-        "date": "2026-11-28T15:00:00",
-        "journee": "3",
-        "home": "U.S. COLOMIERS BASKET 3",
-        "away": "ABB CORNEBARRIEU 2",
-        "isHome": false,
-        "opponent": "U.S. COLOMIERS BASKET 3",
-        "venue": "GYMNASE RENE PIQUEMAL N1",
-        "address": "15 Rue Alfred de Vigny",
         "played": true,
         "postponed": false,
-        "scoreHome": 46,
-        "scoreAway": 27
+        "scoreHome": 17,
+        "scoreAway": 10
       },
       "count": 12,
-      "updatedAt": "2026-12-03T21:13:03+00:00"
+      "updatedAt": "2026-12-06T02:49:50+00:00"
     },
     "u11f": {
-      "next": {
+      "next": null,
+      "last": {
         "date": "2026-12-05T13:00:00",
         "journee": "4",
         "home": "ABB CORNEBARRIEU",
@@ -396,38 +397,24 @@
         "opponent": "BASKET BRAX",
         "venue": "ESPACE SPORTIF P. de COUBERTIN",
         "address": "Chemin des Ambrits",
-        "played": false,
-        "postponed": false,
-        "scoreHome": null,
-        "scoreAway": null
-      },
-      "last": {
-        "date": "2026-11-28T10:00:00",
-        "journee": "3",
-        "home": "BLAGNAC BASKET CLUB",
-        "away": "ABB CORNEBARRIEU",
-        "isHome": false,
-        "opponent": "BLAGNAC BASKET CLUB",
-        "venue": "GYMNASE MERMOZ",
-        "address": "99 CHEMIN D'AUSSONNE",
         "played": true,
         "postponed": false,
-        "scoreHome": 17,
-        "scoreAway": 15
+        "scoreHome": 20,
+        "scoreAway": 12
       },
       "count": 4,
-      "updatedAt": "2026-12-03T21:13:03+00:00"
+      "updatedAt": "2026-12-06T02:49:50+00:00"
     },
     "u11m": {
       "next": {
-        "date": "2026-12-05T10:00:00",
-        "journee": "4",
-        "home": "TOULOUSE LARDENNE BASKET",
+        "date": "2026-12-12T11:00:00",
+        "journee": "5",
+        "home": "U.S. COLOMIERS BASKET",
         "away": "ABB CORNEBARRIEU",
         "isHome": false,
-        "opponent": "TOULOUSE LARDENNE BASKET",
-        "venue": "GYMNASE DU PETIT CAPITOLE",
-        "address": "153 Avenue de Lardenne",
+        "opponent": "U.S. COLOMIERS BASKET",
+        "venue": "GYMNASE RENE PIQUEMAL N1",
+        "address": "15 Rue Alfred de Vigny",
         "played": false,
         "postponed": false,
         "scoreHome": null,
@@ -448,7 +435,7 @@
         "scoreAway": 19
       },
       "count": 5,
-      "updatedAt": "2026-12-03T21:13:03+00:00"
+      "updatedAt": "2026-12-06T02:49:50+00:00"
     }
   }
 }
