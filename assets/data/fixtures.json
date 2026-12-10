@@ -1,6 +1,6 @@
 {
   "_comment": "Prochaine et derniere rencontre de chaque equipe, produites par scripts/fetch_standings.py depuis l'API FFBB. NE PAS EDITER A LA MAIN : le fichier est reecrit a chaque execution du workflow .github/workflows/classements.yml.",
-  "updatedAt": "2026-12-06T22:30:10+00:00",
+  "updatedAt": "2026-12-10T10:00:26+00:00",
   "teams": {
     "sf1": {
       "next": {
@@ -32,7 +32,7 @@
         "scoreAway": 97
       },
       "count": 22,
-      "updatedAt": "2026-12-06T22:30:10+00:00"
+      "updatedAt": "2026-12-10T10:00:26+00:00"
     },
     "sf2": {
       "next": {
@@ -64,7 +64,7 @@
         "scoreAway": 44
       },
       "count": 18,
-      "updatedAt": "2026-12-06T22:30:10+00:00"
+      "updatedAt": "2026-12-10T10:00:26+00:00"
     },
     "sf3": {
       "next": {
@@ -96,7 +96,7 @@
         "scoreAway": 62
       },
       "count": 22,
-      "updatedAt": "2026-12-06T22:30:10+00:00"
+      "updatedAt": "2026-12-10T10:00:26+00:00"
     },
     "sg1": {
       "next": {
@@ -127,8 +127,8 @@
         "scoreHome": 71,
         "scoreAway": 79
       },
-      "count": 22,
-      "updatedAt": "2026-12-06T22:30:10+00:00"
+      "count": 20,
+      "updatedAt": "2026-12-10T10:00:26+00:00"
     },
     "sg2": {
       "next": {
@@ -159,8 +159,8 @@
         "scoreHome": 80,
         "scoreAway": 72
       },
-      "count": 22,
-      "updatedAt": "2026-12-06T22:30:10+00:00"
+      "count": 20,
+      "updatedAt": "2026-12-10T10:00:26+00:00"
     },
     "u18f": {
       "next": {
@@ -192,7 +192,7 @@
         "scoreAway": 49
       },
       "count": 14,
-      "updatedAt": "2026-12-06T22:30:10+00:00"
+      "updatedAt": "2026-12-10T10:00:26+00:00"
     },
     "u18g": {
       "next": {
@@ -224,7 +224,7 @@
         "scoreAway": 70
       },
       "count": 14,
-      "updatedAt": "2026-12-06T22:30:10+00:00"
+      "updatedAt": "2026-12-10T10:00:26+00:00"
     },
     "u15f": {
       "next": {
@@ -256,7 +256,7 @@
         "scoreAway": 56
       },
       "count": 14,
-      "updatedAt": "2026-12-06T22:30:10+00:00"
+      "updatedAt": "2026-12-10T10:00:26+00:00"
     },
     "u15g": {
       "next": {
@@ -288,7 +288,7 @@
         "scoreAway": 60
       },
       "count": 14,
-      "updatedAt": "2026-12-06T22:30:10+00:00"
+      "updatedAt": "2026-12-10T10:00:26+00:00"
     },
     "u13f": {
       "next": {
@@ -320,7 +320,7 @@
         "scoreAway": 21
       },
       "count": 14,
-      "updatedAt": "2026-12-06T22:30:10+00:00"
+      "updatedAt": "2026-12-10T10:00:26+00:00"
     },
     "u13g1": {
       "next": {
@@ -352,7 +352,7 @@
         "scoreAway": 35
       },
       "count": 14,
-      "updatedAt": "2026-12-06T22:30:10+00:00"
+      "updatedAt": "2026-12-10T10:00:26+00:00"
     },
     "u13g2": {
       "next": {
@@ -384,7 +384,7 @@
         "scoreAway": 10
       },
       "count": 12,
-      "updatedAt": "2026-12-06T22:30:10+00:00"
+      "updatedAt": "2026-12-10T10:00:26+00:00"
     },
     "u11f": {
       "next": null,
@@ -403,7 +403,7 @@
         "scoreAway": 12
       },
       "count": 4,
-      "updatedAt": "2026-12-06T22:30:10+00:00"
+      "updatedAt": "2026-12-10T10:00:26+00:00"
     },
     "u11m": {
       "next": {
@@ -435,7 +435,7 @@
         "scoreAway": 19
       },
       "count": 5,
-      "updatedAt": "2026-12-06T22:30:10+00:00"
+      "updatedAt": "2026-12-10T10:00:26+00:00"
     }
   }
 }
