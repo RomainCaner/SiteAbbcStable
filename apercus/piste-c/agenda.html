@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr" data-base="">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agenda · ABB Cornebarrieu</title>
+  <meta name="description" content="Agenda de l'ABB Cornebarrieu : tous les événements du club, à venir et passés.">
+  <meta name="theme-color" content="#226321">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Agenda · ABB Cornebarrieu">
+  <meta property="og:description" content="Tous les rendez-vous du club ABBC : repas, lotos, tournois et temps forts de la saison.">
+  <meta property="og:image" content="https://romaincaner.github.io/SiteAbbcStable/assets/images/Baniere.jpg">
+  <meta property="og:url" content="https://romaincaner.github.io/SiteAbbcStable/agenda.html">
+  <meta property="og:locale" content="fr_FR">
+
+  <link rel="canonical" href="https://romaincaner.github.io/SiteAbbcStable/agenda.html">
+  <link rel="icon" type="image/jpeg" href="assets/images/Logo.jpg">
+
+  <!-- Thème appliqué avant le rendu pour éviter un flash clair (cf. core/theme.js). -->
+  <script>
+    (function () {
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('abbc-theme') || 'light';
+      } catch (_) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body data-page="agenda">
+
+  <a href="#main" class="skip-link">Aller au contenu principal</a>
+  <div data-partial="navbar"></div>
+
+  <main id="main">
+    <header class="page-head">
+      <div class="container">
+        <nav aria-label="Fil d'Ariane" class="breadcrumb">
+          <a href="index.html">Accueil</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Agenda</span>
+        </nav>
+        <h1 class="page-head__title">Agenda du club</h1>
+        <p class="page-head__lede">Repas, lotos, tournois et temps forts : tous les rendez-vous de la saison.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <!-- Rempli par content/events.js depuis assets/data/events.json -->
+        <div id="agenda-list">
+          <p>Chargement de l'agenda…</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div data-partial="footer"></div>
+
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>

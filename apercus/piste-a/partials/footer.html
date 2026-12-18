@@ -1,0 +1,95 @@
+<!--
+  partials/footer.html — Pied de page, injecté par core/partials.js.
+  Les liens sociaux (data-social), les coordonnées (data-config) et le
+  formulaire de newsletter sont renseignés depuis assets/data/config.json par
+  content/config.js.
+-->
+
+<footer class="site-footer">
+  <div class="container">
+
+    <div class="site-footer__grid">
+
+      <div>
+        <a href="{{base}}index.html" class="brand">
+          <img src="{{base}}assets/images/Logo.jpg" alt="" width="44" height="44">
+          <span class="brand__name">ABBC<small>Cornebarrieu</small></span>
+        </a>
+        <p class="text-sm mt-4">
+          Association Basket-Ball de Cornebarrieu —
+          <span data-config="licencies">180</span>+ licenciés et
+          <span data-config="equipesCount">17</span> équipes des U7 aux Seniors.
+        </p>
+        <div class="socials">
+          <a href="https://www.facebook.com/" data-social="facebook" target="_blank" rel="noopener" class="social" aria-label="Facebook">
+            <i class="fab fa-facebook-f" aria-hidden="true"></i>
+          </a>
+          <a href="https://www.instagram.com/" data-social="instagram" target="_blank" rel="noopener" class="social" aria-label="Instagram">
+            <i class="fab fa-instagram" aria-hidden="true"></i>
+          </a>
+          <a href="https://www.tiktok.com/" data-social="tiktok" target="_blank" rel="noopener" class="social" aria-label="TikTok">
+            <i class="fab fa-tiktok" aria-hidden="true"></i>
+          </a>
+          <a href="https://www.youtube.com/" data-social="youtube" target="_blank" rel="noopener" class="social" aria-label="YouTube">
+            <i class="fab fa-youtube" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+
+      <nav aria-label="Navigation du pied de page">
+        <h3>Le club</h3>
+        <ul class="footer-links">
+          <li><a href="{{base}}index.html">Accueil</a></li>
+          <li><a href="{{base}}equipes.html">Nos équipes</a></li>
+          <li><a href="{{base}}agenda.html">Agenda</a></li>
+          <li><a href="{{base}}actualites.html">Actualités</a></li>
+          <li><a href="{{base}}partenaires.html">Partenaires</a></li>
+          <li><a href="{{base}}boutique.html">Boutique</a></li>
+          <li><a href="{{base}}contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h3>Nous trouver</h3>
+        <ul class="footer-contact">
+          <li>
+            <i class="fas fa-location-dot" aria-hidden="true"></i>
+            <span data-config="city">Cornebarrieu, Haute-Garonne (31)</span>
+          </li>
+          <li>
+            <i class="fas fa-envelope" aria-hidden="true"></i>
+            <a href="mailto:bureau.abbc@gmail.com" data-config="email">bureau.abbc@gmail.com</a>
+          </li>
+          <li>
+            <i class="fas fa-basketball" aria-hidden="true"></i>
+            <span>Saison <span data-config="season">2026-2027</span></span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Masqué tant que config.json ne désigne pas de service d'emailing
+           (clé `newsletter`) : voir content/config.js. -->
+      <div id="newsletter" hidden>
+        <h3>Newsletter</h3>
+        <p class="text-sm">Toute l'actualité du club, une fois par mois.</p>
+        <form id="newsletter-form" class="newsletter" method="post" target="_blank" novalidate>
+          <label for="newsletter-email" class="visually-hidden">Adresse email</label>
+          <input type="email" id="newsletter-email" name="EMAIL" required placeholder="votre@email.fr" autocomplete="email">
+          <button type="submit" class="btn btn--accent btn--sm">OK</button>
+        </form>
+        <p id="newsletter-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+      </div>
+
+    </div>
+
+    <div class="site-footer__bottom">
+      <p>&copy; <span id="current-year">2026</span> ABBC Cornebarrieu — Tous droits réservés.</p>
+      <p>Conçu et développé par Romain Caner</p>
+    </div>
+
+  </div>
+</footer>
+
+<button type="button" id="back-to-top" class="to-top" aria-label="Retour en haut de la page">
+  <i class="fas fa-arrow-up" aria-hidden="true"></i>
+</button>

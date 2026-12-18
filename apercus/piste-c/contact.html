@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr" data-base="">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact · ABB Cornebarrieu</title>
+  <meta name="description" content="Contactez l'Association Basket-Ball de Cornebarrieu : inscriptions, renseignements sur les équipes et les entraînements.">
+  <meta name="theme-color" content="#226321">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact · ABB Cornebarrieu">
+  <meta property="og:description" content="Une question ? Le bureau de l'ABBC vous répond.">
+  <meta property="og:image" content="https://romaincaner.github.io/SiteAbbcStable/assets/images/Baniere.jpg">
+  <meta property="og:url" content="https://romaincaner.github.io/SiteAbbcStable/contact.html">
+  <meta property="og:locale" content="fr_FR">
+
+  <link rel="canonical" href="https://romaincaner.github.io/SiteAbbcStable/contact.html">
+  <link rel="icon" type="image/jpeg" href="assets/images/Logo.jpg">
+
+  <!-- Thème appliqué avant le rendu pour éviter un flash clair (cf. core/theme.js). -->
+  <script>
+    (function () {
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('abbc-theme') || 'light';
+      } catch (_) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body data-page="contact">
+
+  <a href="#main" class="skip-link">Aller au contenu principal</a>
+  <div data-partial="navbar"></div>
+
+  <main id="main">
+    <header class="page-head">
+      <div class="container">
+        <nav aria-label="Fil d'Ariane" class="breadcrumb">
+          <a href="index.html">Accueil</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Contact</span>
+        </nav>
+        <h1 class="page-head__title">Nous contacter</h1>
+        <p class="page-head__lede">Inscriptions, renseignements, partenariats : le bureau vous répond sous 48 h.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-layout">
+
+          <div class="stack reveal" style="--flow: var(--space-5)">
+            <h2>Envoyer un message au club</h2>
+            <p class="lede">
+              Inscriptions, créneaux d'entraînement, partenariat : un membre du bureau vous
+              répond dans les plus brefs délais.
+            </p>
+
+            <!-- Envoi par le service désigné dans config.json (`contactForm`) :
+                 voir content/contact.js. Sans JavaScript, le lien e-mail ci-contre
+                 reste disponible. -->
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="contact-form__row">
+                <div class="field">
+                  <label for="cf-name">Nom et prénom</label>
+                  <input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="120">
+                </div>
+                <div class="field">
+                  <label for="cf-phone">Téléphone <span class="field__optional">(facultatif)</span></label>
+                  <input id="cf-phone" name="phone" type="tel" autocomplete="tel" maxlength="30">
+                </div>
+              </div>
+              <div class="contact-form__row">
+                <div class="field">
+                  <label for="cf-email">Adresse e-mail</label>
+                  <input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="160">
+                </div>
+                <div class="field">
+                  <label for="cf-topic">Objet</label>
+                  <select id="cf-topic" name="topic" required>
+                    <option value="">Choisir un objet</option>
+                    <option>Inscription et licence</option>
+                    <option>Entraînements et équipes</option>
+                    <option>Partenariat et sponsoring</option>
+                    <option>Bénévolat</option>
+                    <option>Boutique</option>
+                    <option>Autre demande</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label for="cf-message">Message</label>
+                <textarea id="cf-message" name="message" rows="7" required maxlength="5000"></textarea>
+              </div>
+              <!-- Piège à robots : invisible pour un visiteur, rempli par les robots. -->
+              <div class="contact-form__trap" aria-hidden="true">
+                <label for="cf-website">Ne pas remplir</label>
+                <input id="cf-website" name="_honey" type="text" tabindex="-1" autocomplete="off">
+              </div>
+              <label class="field-check">
+                <input id="cf-consent" name="consent" type="checkbox" required>
+                <span>J'accepte que ces informations soient utilisées par l'ABBC pour répondre à ma demande, et à rien d'autre.</span>
+              </label>
+              <div class="contact-form__actions">
+                <button type="submit" class="btn btn--accent">
+                  <i class="fas fa-paper-plane" aria-hidden="true"></i> Envoyer le message
+                </button>
+              </div>
+              <p id="contact-feedback" class="contact-form__feedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <aside class="stack reveal" data-delay="1" style="--flow: var(--space-5)">
+            <h3>Le bureau du club</h3>
+            <p>
+              <a href="mailto:bureau.abbc@gmail.com" class="btn btn--primary btn--wrap">
+                <i class="fas fa-envelope" aria-hidden="true"></i>
+                <span data-config="email">bureau.abbc@<wbr>gmail.com</span>
+              </a>
+            </p>
+            <dl class="info-list">
+              <div class="info-row">
+                <dt><i class="fas fa-location-dot" aria-hidden="true"></i> Adresse</dt>
+                <dd><span data-config="city">Cornebarrieu, Haute-Garonne (31)</span></dd>
+              </div>
+              <div class="info-row">
+                <dt><i class="fas fa-clock" aria-hidden="true"></i> Délai de réponse</dt>
+                <dd>Sous 48 h en moyenne</dd>
+              </div>
+              <div class="info-row">
+                <dt><i class="fas fa-calendar" aria-hidden="true"></i> Saison</dt>
+                <dd><span data-config="season">2026-2027</span></dd>
+              </div>
+              <div class="info-row">
+                <dt><i class="fas fa-basketball" aria-hidden="true"></i> Licenciés</dt>
+                <dd><span data-config="licencies">180</span>+</dd>
+              </div>
+            </dl>
+            <p class="muted">
+              Pour ne rien rater de l'actualité du club, suivez-nous sur
+              <a href="https://www.instagram.com/" data-social="instagram" class="underline" target="_blank" rel="noopener noreferrer">Instagram</a>
+              et
+              <a href="https://www.facebook.com/" data-social="facebook" class="underline" target="_blank" rel="noopener noreferrer">Facebook</a>.
+            </p>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--brand">
+      <div class="container">
+        <div class="grid grid--3">
+          <div>
+            <h3 class="mb-4"><i class="fas fa-user-plus" aria-hidden="true"></i> S'inscrire</h3>
+            <p class="muted">
+              Dès 5 ans, du loisir à la compétition. Une séance d'essai est possible avant de s'engager.
+            </p>
+          </div>
+          <div>
+            <h3 class="mb-4"><i class="fas fa-hands-helping" aria-hidden="true"></i> Devenir bénévole</h3>
+            <p class="muted">
+              Table de marque, arbitrage, buvette, déplacements : le club vit grâce à ses bénévoles.
+            </p>
+          </div>
+          <div>
+            <h3 class="mb-4"><i class="fas fa-handshake" aria-hidden="true"></i> Nous soutenir</h3>
+            <p class="muted">
+              Entreprises et commerçants locaux, découvrez nos formules de
+              <a href="partenaires.html" class="underline">partenariat</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div data-partial="footer"></div>
+
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>

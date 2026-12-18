@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr" data-base="">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Actualités · ABB Cornebarrieu</title>
+  <meta name="description" content="Actualités de l'ABB Cornebarrieu : news du club, résumés de matchs et annonces.">
+  <meta name="theme-color" content="#226321">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Actualités · ABB Cornebarrieu">
+  <meta property="og:description" content="Toute l'actualité du club ABBC.">
+  <meta property="og:image" content="https://romaincaner.github.io/SiteAbbcStable/assets/images/Baniere.jpg">
+  <meta property="og:url" content="https://romaincaner.github.io/SiteAbbcStable/actualites.html">
+  <meta property="og:locale" content="fr_FR">
+
+  <link rel="canonical" href="https://romaincaner.github.io/SiteAbbcStable/actualites.html">
+  <link rel="icon" type="image/jpeg" href="assets/images/Logo.jpg">
+
+  <!-- Thème appliqué avant le rendu pour éviter un flash clair (cf. core/theme.js). -->
+  <script>
+    (function () {
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('abbc-theme') || 'light';
+      } catch (_) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body data-page="actualites">
+
+  <a href="#main" class="skip-link">Aller au contenu principal</a>
+  <div data-partial="navbar"></div>
+
+  <main id="main">
+    <header class="page-head">
+      <div class="container">
+        <nav aria-label="Fil d'Ariane" class="breadcrumb">
+          <a href="index.html">Accueil</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Actualités</span>
+        </nav>
+        <h1 class="page-head__title">Actualités</h1>
+        <p class="page-head__lede">La vie du club, match après match.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <!-- Rempli par content/news.js depuis assets/data/news.json -->
+        <div id="news-list" class="grid grid--3">
+          <p>Chargement des actualités…</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div data-partial="footer"></div>
+
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>

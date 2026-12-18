@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="fr" data-base="">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ABBC · Association Basket-Ball Cornebarrieu</title>
+  <meta name="description" content="Site officiel de l'Association Basket-Ball de Cornebarrieu (ABBC). 180+ licenciés, 17 équipes des U7 aux Seniors. Résultats, classements et actualités du club.">
+  <meta name="theme-color" content="#226321">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ABBC · Association Basket-Ball Cornebarrieu">
+  <meta property="og:description" content="Le club de basket de Cornebarrieu — 180+ licenciés, 17 équipes des U7 aux Seniors.">
+  <meta property="og:image" content="https://romaincaner.github.io/SiteAbbcStable/assets/images/Baniere.jpg">
+  <meta property="og:url" content="https://romaincaner.github.io/SiteAbbcStable/">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="canonical" href="https://romaincaner.github.io/SiteAbbcStable/">
+  <link rel="icon" type="image/jpeg" href="assets/images/Logo.jpg">
+
+  <!-- Thème appliqué avant le rendu pour éviter un flash clair (cf. core/theme.js). -->
+  <script>
+    (function () {
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('abbc-theme') || 'light';
+      } catch (_) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body data-page="accueil" data-hero>
+
+  <a href="#main" class="skip-link">Aller au contenu principal</a>
+  <div data-partial="navbar"></div>
+
+  <main id="main">
+
+    <!-- ================= Bandeau d'accueil ================= -->
+    <section class="hero">
+      <!--
+        Trois profondeurs de parallaxe (ui/parallax.js) : le fond traîne
+        derrière le défilement, le texte suit de peu, le ballon le devance.
+      -->
+      <div class="hero__media" data-parallax="0.22">
+        <img src="assets/images/Baniere.jpg" alt="" width="1920" height="1080" fetchpriority="high">
+      </div>
+
+      <div class="container hero__inner">
+        <div data-parallax="0.06">
+          <p class="hero__season">Saison <span data-config="season">2026-2027</span></p>
+          <h1 class="hero__title">
+            <span>Association</span>
+            <span>Basket‑Ball</span>
+            <span class="is-accent">Cornebarrieu</span>
+          </h1>
+          <p class="hero__lede">
+            <b><span data-config="licencies">180</span>+ licenciés</b> et
+            <b><span data-config="equipesCount">17</span> équipes</b> des U7 aux Seniors.
+            Du premier dribble à la Nationale, le basket se vit ici.
+          </p>
+          <div class="cluster">
+            <a href="equipes.html" class="btn btn--accent">
+              <i class="fas fa-users" aria-hidden="true"></i> Nos équipes
+            </a>
+            <a href="contact.html" class="btn btn--outline">
+              <i class="fas fa-user-plus" aria-hidden="true"></i> Nous rejoindre
+            </a>
+          </div>
+        </div>
+
+        <!--
+          Conteneur de la scène 3D. Le canvas y est injecté par ui/hero3d.js.
+          Le repli ci-dessous reste visible tant que la 3D n'a pas démarré, et
+          définitivement si le navigateur ne gère pas WebGL.
+        -->
+        <div class="hero__visual" data-parallax="-0.08">
+          <div data-hero3d class="hero-3d" role="img" aria-label="Ballon de basket en 3D aux couleurs du club">
+            <div class="hero-3d__fallback">
+              <img src="assets/images/Logo.jpg" alt="" width="320" height="320">
+            </div>
+            <p class="hero-3d__hint" aria-hidden="true">Faites tourner le ballon</p>
+          </div>
+        </div>
+      </div>
+
+      <p class="hero__scroll" aria-hidden="true">
+        <span>Découvrir</span>
+        <i class="fas fa-chevron-down"></i>
+      </p>
+    </section>
+
+    <!-- Bandeau du prochain rendez-vous, rempli par content/events.js -->
+    <div class="nextup" id="nextup"></div>
+
+    <!-- ================= Le club ================= -->
+    <section class="section section--raised" id="club">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2 class="section__title">Bienvenue à l'ABBC</h2>
+          </div>
+          <a href="contact.html" class="link-arrow">
+            Nous contacter
+          </a>
+        </div>
+
+        <div class="grid grid--2 grid--airy">
+          <div class="stack reveal" style="--flow: var(--space-5)">
+            <!-- TODO : remplacer par la vraie histoire du club (année de création, étapes clés). -->
+            <p class="lede">
+              Depuis plus de quarante ans, l'Association Basket-Ball de Cornebarrieu fait vivre
+              le ballon orange en Haute-Garonne, du baby-basket à la Nationale 3.
+            </p>
+            <p>
+              Nos <span data-config="licencies">180</span> licenciés s'entraînent au gymnase
+              municipal autour de valeurs simples : le respect, le collectif et le plaisir de
+              jouer. Chaque catégorie a sa place, du loisir à la compétition.
+            </p>
+            <p>
+              Joueur, parent, bénévole ou partenaire — il y a un maillot pour vous à l'ABBC.
+            </p>
+            <p>
+              <a href="equipes.html" class="btn btn--primary btn--sm">
+                Découvrir les équipes
+              </a>
+            </p>
+          </div>
+
+          <!-- Aperçu B : la montée des catégories remplace les chiffres clés.
+               C'est une vraie séquence (par âge) : la ligne la représente. -->
+          <div class="ladder">
+            <p class="ladder__title">Du premier dribble à la Nationale 3</p>
+            <ol class="ladder__track">
+              <li class="ladder__step">
+                <span class="ladder__age">U7</span>
+                <span class="ladder__name">Baby-basket</span>
+                <span class="ladder__teams">plateaux, sans classement</span>
+              </li>
+              <li class="ladder__step">
+                <span class="ladder__age">U9</span>
+                <span class="ladder__name">Mini-poussins</span>
+                <span class="ladder__teams">plateaux, sans classement</span>
+              </li>
+              <li class="ladder__step">
+                <span class="ladder__age">U11</span>
+                <span class="ladder__name">Poussins</span>
+                <span class="ladder__teams">2 équipes en championnat</span>
+              </li>
+              <li class="ladder__step">
+                <span class="ladder__age">U13</span>
+                <span class="ladder__name">Benjamins</span>
+                <span class="ladder__teams">3 équipes en championnat</span>
+              </li>
+              <li class="ladder__step">
+                <span class="ladder__age">U15</span>
+                <span class="ladder__name">Minimes</span>
+                <span class="ladder__teams">2 équipes en championnat</span>
+              </li>
+              <li class="ladder__step">
+                <span class="ladder__age">U18</span>
+                <span class="ladder__name">Cadets</span>
+                <span class="ladder__teams">2 équipes en championnat</span>
+              </li>
+              <li class="ladder__step">
+                <span class="ladder__age">Seniors</span>
+                <span class="ladder__name">jusqu’à la Nationale 3</span>
+                <span class="ladder__teams">5 équipes en championnat</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Prochaines rencontres ================= -->
+    <section class="section section--dark">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2 class="section__title">Les prochaines rencontres</h2>
+          </div>
+          <a href="equipes.html" class="link-arrow">
+            Classements par équipe
+          </a>
+        </div>
+
+        <!--
+          Rempli par content/fixtures.js depuis assets/data/fixtures.json
+          (API FFBB). Remplace le widget « rencontres de la semaine » de
+          Score'n'co, qui était rempli par content/scorenco.js depuis
+          config.json (scorenco.weekEvents) :
+
+            <div id="club-week-events" class="widget-frame reveal"></div>
+        -->
+        <div id="club-fixtures" class="reveal"></div>
+      </div>
+    </section>
+
+    <!-- ================= Actualités ================= -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2 class="section__title">La vie du club</h2>
+          </div>
+          <a href="actualites.html" class="link-arrow">
+            Toutes les actus
+          </a>
+        </div>
+
+        <!--
+          Grille éditoriale remplie par content/news.js : le premier article
+          occupe la grande carte de gauche, les suivants la colonne de droite.
+        -->
+        <div id="news-grid" class="news-grid">
+          <p>Chargement des actualités…</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Agenda ================= -->
+    <section class="section section--raised" id="agenda">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2 class="section__title">Les prochains rendez-vous</h2>
+          </div>
+          <a href="agenda.html" class="link-arrow">
+            Tout l'agenda
+          </a>
+        </div>
+
+        <!-- Rempli par content/events.js (3 prochains événements) -->
+        <div id="events-grid" class="stack" style="--flow: var(--space-4)">
+          <p>Chargement de l'agenda…</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Nous rejoindre ================= -->
+    <section class="section section--brand" id="inscriptions">
+      <div class="container">
+        <div class="grid grid--2 grid--airy grid--center">
+          <div>
+            <h2 class="display-md mb-4">
+              Rejoignez le club<br>pour la saison <span class="nowrap" data-config="season">2026-2027</span>
+            </h2>
+            <p class="muted narrow">
+              Les inscriptions sont ouvertes à toutes et tous, dès 5 ans, du loisir à la
+              compétition. Une séance d'essai est possible avant de s'engager.
+            </p>
+          </div>
+          <div class="cluster push-right">
+            <a href="contact.html" class="btn btn--accent">
+              <i class="fas fa-user-plus" aria-hidden="true"></i> S'inscrire
+            </a>
+            <a href="partenaires.html" class="btn btn--outline">
+              <i class="fas fa-handshake" aria-hidden="true"></i> Devenir partenaire
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div data-partial="footer"></div>
+
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>

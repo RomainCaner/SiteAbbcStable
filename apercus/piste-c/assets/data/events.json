@@ -1,0 +1,35 @@
+[
+  {
+    "_comment": "Chaque evenement : 'date' au format ISO AAAA-MM-JJ. 'color' parmi red, orange, yellow, green, forest, blue, purple — elle teinte le bloc date et l'etiquette. 'icon' = nom d'icone Font Awesome, sans le prefixe fa-. 'dateToConfirm': true affiche une mention « date a confirmer » sur la carte, quand la date n'est pas encore arretee. Les evenements passes sont masques sur l'accueil mais restent visibles sur agenda.html.",
+    "title": "Repas de Noël du Club",
+    "category": "Traditionnel",
+    "color": "red",
+    "icon": "utensils",
+    "date": "2026-12-11",
+    "time": "19h30",
+    "location": "Salle des fêtes de Cornebarrieu",
+    "description": "Moment convivial pour tous les licenciés et leurs familles."
+  },
+  {
+    "title": "Loto du Club",
+    "category": "Loto",
+    "color": "yellow",
+    "icon": "dice",
+    "date": "2027-02-06",
+    "time": "20h00",
+    "location": "Salle des fêtes de Cornebarrieu",
+    "description": "Lots à gagner et ambiance garantie !",
+    "dateToConfirm": true
+  },
+  {
+    "title": "Tournoi de fin de saison",
+    "category": "Tournoi",
+    "color": "green",
+    "icon": "medal",
+    "date": "2027-06-19",
+    "time": "Toute la journée",
+    "location": "Gymnase municipal de Cornebarrieu",
+    "description": "Clôture festive de la saison.",
+    "dateToConfirm": true
+  }
+]

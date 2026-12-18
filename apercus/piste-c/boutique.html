@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr" data-base="">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boutique · ABB Cornebarrieu</title>
+  <meta name="description" content="La boutique officielle de l'ABB Cornebarrieu sur HelloAsso : maillots, sweats et accessoires aux couleurs du club.">
+  <meta name="theme-color" content="#226321">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Boutique · ABB Cornebarrieu">
+  <meta property="og:description" content="Équipez-vous aux couleurs de l'ABBC.">
+  <meta property="og:image" content="https://romaincaner.github.io/SiteAbbcStable/assets/images/Baniere.jpg">
+  <meta property="og:url" content="https://romaincaner.github.io/SiteAbbcStable/boutique.html">
+  <meta property="og:locale" content="fr_FR">
+
+  <link rel="canonical" href="https://romaincaner.github.io/SiteAbbcStable/boutique.html">
+  <link rel="icon" type="image/jpeg" href="assets/images/Logo.jpg">
+
+  <!-- Thème appliqué avant le rendu pour éviter un flash clair (cf. core/theme.js). -->
+  <script>
+    (function () {
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('abbc-theme') || 'light';
+      } catch (_) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body data-page="boutique">
+
+  <a href="#main" class="skip-link">Aller au contenu principal</a>
+  <div data-partial="navbar"></div>
+
+  <main id="main">
+    <header class="page-head">
+      <div class="container">
+        <nav aria-label="Fil d'Ariane" class="breadcrumb">
+          <a href="index.html">Accueil</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Boutique</span>
+        </nav>
+        <h1 class="page-head__title">Boutique</h1>
+        <p class="page-head__lede">Maillots, sweats et accessoires officiels. Chaque achat finance les activités du club.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid grid--2 grid--airy grid--center">
+          <div class="stack reveal" style="--flow: var(--space-5)">
+            <h2>La boutique officielle</h2>
+            <p class="lede">
+              La boutique du club est hébergée sur HelloAsso, plateforme sécurisée dédiée
+              aux associations. Commande et paiement en quelques clics.
+            </p>
+            <p>
+              <a href="https://www.helloasso.com/associations/association-de-basket-ball-de-cornebarrieu/boutiques/boutique-abbc"
+                 target="_blank" rel="noopener noreferrer" class="btn btn--accent btn--wrap">
+                <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                Accéder à la boutique
+              </a>
+            </p>
+          </div>
+
+          <div class="grid gap-4 reveal" data-delay="1">
+            <div class="event" style="--event-accent: var(--orange-500)">
+              <div class="event__date"><i class="fas fa-shirt" aria-hidden="true"></i></div>
+              <div>
+                <h3 class="event__title">Équipements officiels</h3>
+                <p class="event__text">Portez les couleurs du club à l'entraînement comme en match.</p>
+              </div>
+            </div>
+            <div class="event" style="--event-accent: var(--green-600)">
+              <div class="event__date"><i class="fas fa-heart" aria-hidden="true"></i></div>
+              <div>
+                <h3 class="event__title">Vous soutenez le club</h3>
+                <p class="event__text">Chaque achat finance directement les activités et le matériel.</p>
+              </div>
+            </div>
+            <div class="event" style="--event-accent: #6B3FA0">
+              <div class="event__date"><i class="fas fa-shield-halved" aria-hidden="true"></i></div>
+              <div>
+                <h3 class="event__title">Paiement sécurisé</h3>
+                <p class="event__text">
+                  Une question sur une commande ?
+                  <a href="mailto:bureau.abbc@gmail.com" class="underline">Écrivez-nous</a>.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div data-partial="footer"></div>
+
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>

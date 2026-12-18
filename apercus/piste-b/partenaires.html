@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr" data-base="">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Partenaires · ABB Cornebarrieu</title>
+  <meta name="description" content="Les partenaires de l'ABB Cornebarrieu et les formules pour soutenir le club.">
+  <meta name="theme-color" content="#226321">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Partenaires · ABB Cornebarrieu">
+  <meta property="og:description" content="Ils soutiennent l'ABBC — et vous pouvez les rejoindre.">
+  <meta property="og:image" content="https://romaincaner.github.io/SiteAbbcStable/assets/images/Baniere.jpg">
+  <meta property="og:url" content="https://romaincaner.github.io/SiteAbbcStable/partenaires.html">
+  <meta property="og:locale" content="fr_FR">
+
+  <link rel="canonical" href="https://romaincaner.github.io/SiteAbbcStable/partenaires.html">
+  <link rel="icon" type="image/jpeg" href="assets/images/Logo.jpg">
+
+  <!-- Thème appliqué avant le rendu pour éviter un flash clair (cf. core/theme.js). -->
+  <script>
+    (function () {
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('abbc-theme') || 'light';
+      } catch (_) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body data-page="partenaires">
+
+  <a href="#main" class="skip-link">Aller au contenu principal</a>
+  <div data-partial="navbar"></div>
+
+  <main id="main">
+    <header class="page-head">
+      <div class="container">
+        <nav aria-label="Fil d'Ariane" class="breadcrumb">
+          <a href="index.html">Accueil</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Partenaires</span>
+        </nav>
+        <h1 class="page-head__title">Nos partenaires</h1>
+        <p class="page-head__lede">Ils nous font confiance et nous accompagnent tout au long de la saison.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2 class="section__title">Ils soutiennent le club</h2>
+          </div>
+        </div>
+
+        <!--
+          Rempli par content/partners.js depuis assets/data/partners.json.
+          Ajouter un partenaire : déposer son logo dans
+          assets/images/partenaires/ puis ajouter une entrée au JSON.
+          Tant que la liste est vide, une invitation s'affiche ici.
+        -->
+        <div id="partners-grid" class="reveal"></div>
+      </div>
+    </section>
+
+    <section class="section section--dark">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2 class="section__title">Devenez partenaire de l'ABBC</h2>
+          </div>
+          <a href="mailto:bureau.abbc@gmail.com?subject=Demande%20de%20partenariat" class="link-arrow">
+            Demander le dossier
+          </a>
+        </div>
+
+        <div class="grid grid--3">
+          <div class="card reveal">
+            <div class="card__body">
+              <span class="chip">Visibilité</span>
+              <h3 class="card__title">Votre logo partout</h3>
+              <p class="card__text">
+                Maillots, panneaux du gymnase, site internet et réseaux sociaux du club.
+              </p>
+            </div>
+          </div>
+          <div class="card reveal" data-delay="1">
+            <div class="card__body">
+              <span class="chip">Communauté</span>
+              <h3 class="card__title">Un public local</h3>
+              <p class="card__text">
+                Plus de <span data-config="licencies">180</span> licenciés, leurs familles et
+                les supporters présents à chaque rencontre.
+              </p>
+            </div>
+          </div>
+          <div class="card reveal" data-delay="2">
+            <div class="card__body">
+              <span class="chip">Valeurs</span>
+              <h3 class="card__title">Un projet sportif</h3>
+              <p class="card__text">
+                Associez votre marque à la formation des jeunes et au sport amateur du territoire.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--brand">
+      <div class="container cluster cluster--between">
+        <div>
+          <h2>Une question sur le partenariat ?</h2>
+          <p class="muted mt-3">
+            Le bureau vous présente les formules et les contreparties.
+          </p>
+        </div>
+        <a href="mailto:bureau.abbc@gmail.com?subject=Demande%20de%20partenariat" class="btn btn--light">
+          <i class="fas fa-envelope" aria-hidden="true"></i> Nous écrire
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <div data-partial="footer"></div>
+
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
